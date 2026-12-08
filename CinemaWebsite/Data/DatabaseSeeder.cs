@@ -361,16 +361,17 @@ public static class DatabaseSeeder
         var hallsByNumber = (await context.CinemaHalls.ToListAsync())
             .ToDictionary(hall => hall.Number);
         var scheduleDate = DateTime.Today.AddDays(1);
-        var scheduleEnd = scheduleDate.AddDays(1);
+        var scheduleEnd = scheduleDate.AddDays(7);
         var existingScreenings = await context.Screenings
             .Where(screening => screening.StartTime < scheduleEnd && screening.EndTime > scheduleDate)
             .ToListAsync();
 
-        foreach (var screeningSeed in ScreeningSeeds)
+        for (var i = 0; i < ScreeningSeeds.Length; i++)
         {
+            var screeningSeed = ScreeningSeeds[i];
             var movie = moviesByTitle[screeningSeed.MovieTitle];
             var hall = hallsByNumber[screeningSeed.HallNumber];
-            var startTime = scheduleDate.Add(screeningSeed.StartTime.ToTimeSpan());
+            var startTime = scheduleDate.AddDays(i % 7).Add(screeningSeed.StartTime.ToTimeSpan());
             var endTime = startTime.AddMinutes(movie.Duration);
 
             var matchingScreeningExists = existingScreenings.Any(screening =>

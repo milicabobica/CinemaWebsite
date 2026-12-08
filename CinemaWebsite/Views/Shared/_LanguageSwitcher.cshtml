@@ -1,7 +1,8 @@
 @using System.Globalization
 @{
     var culture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
-    var returnUrl = Context.Request.PathBase + Context.Request.Path + Context.Request.QueryString;
+    var request = ViewContext.HttpContext.Request;
+    var returnUrl = request.PathBase + request.Path + request.QueryString;
 }
 <form asp-area="" asp-controller="Home" asp-action="SetLanguage" method="post" class="d-flex gap-1 ms-lg-3" aria-label="English / Македонски">
     <input type="hidden" name="returnUrl" value="@returnUrl" />

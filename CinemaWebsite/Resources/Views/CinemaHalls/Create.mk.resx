@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Hall" xml:space="preserve">
+    <value>Создади Сала</value>
+    <comment>Translate into Macedonian: Create Hall
+      Views/CinemaHalls/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Назад</value>
+    <comment>Translate into Macedonian: ← Back
+      Views/CinemaHalls/Create.cshtml: a text</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Име</value>
+    <comment>Translate into Macedonian: Name
+      Views/CinemaHalls/Create.cshtml: label for Name</comment>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Број</value>
+    <comment>Translate into Macedonian: Number
+      Views/CinemaHalls/Create.cshtml: label for Number</comment>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Капацитет</value>
+    <comment>Translate into Macedonian: Capacity
+      Views/CinemaHalls/Create.cshtml: label for Capacity</comment>
+  </data>
+  <data name="HallType" xml:space="preserve">
+    <value>Тип на Сала</value>
+    <comment>Translate into Macedonian: HallType
+      Views/CinemaHalls/Create.cshtml: label for HallType</comment>
+  </data>
+  <data name="IsAvailable" xml:space="preserve">
+    <value>Слободно</value>
+    <comment>Translate into Macedonian: IsAvailable
+      Views/CinemaHalls/Create.cshtml: label for IsAvailable</comment>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Слободно</value>
+    <comment>Translate into Macedonian: Available
+      Views/CinemaHalls/Create.cshtml: label text</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зачувај</value>
+    <comment>Translate into Macedonian: Save
+      Views/CinemaHalls/Create.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+      Views/CinemaHalls/Create.cshtml: a text</comment>
+  </data>
+</root>

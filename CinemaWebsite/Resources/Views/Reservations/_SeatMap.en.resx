@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Seat map" xml:space="preserve">
+    <value>Seat map</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: div aria-label</comment>
+  </data>
+  <data name="SCREEN" xml:space="preserve">
+    <value>SCREEN</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: div text</comment>
+  </data>
+  <data name="Selected:" xml:space="preserve">
+    <value>Selected:</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Price per seat:" xml:space="preserve">
+    <value>Price per seat:</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Total:" xml:space="preserve">
+    <value>Total:</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Available</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Selected" xml:space="preserve">
+    <value>Selected</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Reserved" xml:space="preserve">
+    <value>Reserved</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Couple (selected together)" xml:space="preserve">
+    <value>Couple (selected together)</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Seat {0}" xml:space="preserve">
+    <value>Seat {0}</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name=", couple seat" xml:space="preserve">
+    <value>, couple seat</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name=", reserved" xml:space="preserve">
+    <value>, reserved</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name=", selects both seats" xml:space="preserve">
+    <value>, selects both seats</value>
+    <comment>Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

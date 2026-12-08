@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Reserve Tickets" xml:space="preserve">
+    <value>Reserve Tickets</value>
+    <comment>Views/Reservations/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/Reservations/Create.cshtml: a text</comment>
+  </data>
+  <data name="Screening information is unavailable. Please return and try again." xml:space="preserve">
+    <value>Screening information is unavailable. Please return and try again.</value>
+    <comment>Views/Reservations/Create.cshtml: div text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>{0} poster</value>
+    <comment>Views/Reservations/Create.cshtml: img alt. Dynamic values: {0} = @screening.Movie.Title</comment>
+  </data>
+  <data name="{0} min" xml:space="preserve">
+    <value>{0} min</value>
+    <comment>Views/Reservations/Create.cshtml: span text. Dynamic values: {0} = @screening.Movie.Duration</comment>
+  </data>
+  <data name="Date &amp; Time" xml:space="preserve">
+    <value>Date &amp; Time</value>
+    <comment>Views/Reservations/Create.cshtml: div text</comment>
+  </data>
+  <data name="Cinema Hall" xml:space="preserve">
+    <value>Cinema Hall</value>
+    <comment>Views/Reservations/Create.cshtml: div text</comment>
+  </data>
+  <data name="Price per Seat" xml:space="preserve">
+    <value>Price per Seat</value>
+    <comment>Views/Reservations/Create.cshtml: div text</comment>
+  </data>
+  <data name="Select Your Seats" xml:space="preserve">
+    <value>Select Your Seats</value>
+    <comment>Views/Reservations/Create.cshtml: h3 text</comment>
+  </data>
+  <data name="Reservation Policy" xml:space="preserve">
+    <value>Reservation Policy</value>
+    <comment>Views/Reservations/Create.cshtml: h6 text</comment>
+  </data>
+  <data name="Your selected seats will be held for exactly 10 minutes. Please complete payment promptly." xml:space="preserve">
+    <value>Your selected seats will be held for exactly 10 minutes. Please complete payment promptly.</value>
+    <comment>Views/Reservations/Create.cshtml: p text</comment>
+  </data>
+  <data name="NumberOfTickets" xml:space="preserve">
+    <value>NumberOfTickets</value>
+    <comment>Views/Reservations/Create.cshtml: label for NumberOfTickets</comment>
+  </data>
+  <data name="Number of Tickets" xml:space="preserve">
+    <value>Number of Tickets</value>
+    <comment>Views/Reservations/Create.cshtml: label text</comment>
+  </data>
+  <data name="Continue to Payment →" xml:space="preserve">
+    <value>Continue to Payment →</value>
+    <comment>Views/Reservations/Create.cshtml: button text</comment>
+  </data>
+  <data name="Your seats were released because payment wasn't completed in time. Please select seats again." xml:space="preserve">
+    <value>Your seats were released because payment wasn't completed in time. Please select seats again.</value>
+    <comment>Views/Reservations/Create.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

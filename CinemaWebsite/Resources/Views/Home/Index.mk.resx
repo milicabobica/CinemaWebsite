@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>Почетна</value>
+    <comment>Translate into Macedonian: Home
+Views/Home/Index.cshtml: page title</comment>
+  </data>
+  <data name="Welcome to" xml:space="preserve">
+    <value>Добредојдовте во</value>
+    <comment>Translate into Macedonian: Welcome to
+Views/Home/Index.cshtml: h1 text</comment>
+  </data>
+  <data name="Motion" xml:space="preserve">
+    <value>Motion</value>
+    <comment>Translate into Macedonian: Motion
+Views/Home/Index.cshtml: span text</comment>
+  </data>
+  <data name="Experience Cinema" xml:space="preserve">
+    <value>Доживејте го киното</value>
+    <comment>Translate into Macedonian: Experience Cinema
+Views/Home/Index.cshtml: p text</comment>
+  </data>
+  <data name="Browse movies" xml:space="preserve">
+    <value>Разгледај филмови</value>
+    <comment>Translate into Macedonian: Browse movies
+Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="Now Showing" xml:space="preserve">
+    <value>Моментално во кино</value>
+    <comment>Translate into Macedonian: Now Showing
+Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="Browse all →" xml:space="preserve">
+    <value>Разгледај ги сите →</value>
+    <comment>Translate into Macedonian: Browse all →
+Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>Постер за {0}</value>
+    <comment>Translate into Macedonian: {0} poster
+Views/Home/Index.cshtml: img alt. Dynamic values: {0} = @m.Title</comment>
+  </data>
+  <data name="Coming Soon" xml:space="preserve">
+    <value>Наскоро</value>
+    <comment>Translate into Macedonian: Coming Soon
+Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="See schedule →" xml:space="preserve">
+    <value>Види распоред →</value>
+    <comment>Translate into Macedonian: See schedule →
+Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="Latest News" xml:space="preserve">
+    <value>Најнови новости</value>
+    <comment>Translate into Macedonian: Latest News
+Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="All news →" xml:space="preserve">
+    <value>Сите новости →</value>
+    <comment>Translate into Macedonian: All news →
+Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="Our Services" xml:space="preserve">
+    <value>Нашите услуги</value>
+    <comment>Translate into Macedonian: Our Services
+Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="View all →" xml:space="preserve">
+    <value>Види ги сите →</value>
+    <comment>Translate into Macedonian: View all →
+Views/Home/Index.cshtml: a text</comment>
+  </data>
+</root>

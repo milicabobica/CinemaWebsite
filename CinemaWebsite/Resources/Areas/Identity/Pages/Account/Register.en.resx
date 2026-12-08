@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Register" xml:space="preserve">
+    <value>Register</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: page title</comment>
+  </data>
+  <data name="Create a new account." xml:space="preserve">
+    <value>Create a new account.</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: h2 text</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: label for Input.Email</comment>
+  </data>
+  <data name="password" xml:space="preserve">
+    <value>password</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: input placeholder</comment>
+  </data>
+  <data name="Password (variant)" xml:space="preserve">
+    <value>Password</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: label for Input.Password</comment>
+  </data>
+  <data name="Confirm password" xml:space="preserve">
+    <value>Confirm password</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: label for Input.ConfirmPassword</comment>
+  </data>
+  <data name="Confirm Password (variant)" xml:space="preserve">
+    <value>Confirm Password</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: label text</comment>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Sign In</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: button text</comment>
+  </data>
+  <data name="Already have an account? Log in" xml:space="preserve">
+    <value>Already have an account? Log in</value>
+    <comment>Areas/Identity/Pages/Account/Register.cshtml: a text</comment>
+  </data>
+</root>

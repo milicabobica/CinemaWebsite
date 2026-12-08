@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="My Reservations" xml:space="preserve">
+    <value>Мои резервации</value>
+    <comment>Translate into Macedonian: My Reservations
+Views/Reservations/MyReservations.cshtml: page title</comment>
+  </data>
+  <data name="You haven't made any reservations yet." xml:space="preserve">
+    <value>Сè уште немате направено резервации.</value>
+    <comment>Translate into Macedonian: You haven't made any reservations yet.
+Views/Reservations/MyReservations.cshtml: p text</comment>
+  </data>
+  <data name="Browse movies" xml:space="preserve">
+    <value>Разгледај филмови</value>
+    <comment>Translate into Macedonian: Browse movies
+Views/Reservations/MyReservations.cshtml: a text</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Филм</value>
+    <comment>Translate into Macedonian: Movie
+Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Проекција</value>
+    <comment>Translate into Macedonian: Screening
+Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Седишта</value>
+    <comment>Translate into Macedonian: Seats
+Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Билети</value>
+    <comment>Translate into Macedonian: Tickets
+Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Вкупно</value>
+    <comment>Translate into Macedonian: Total
+Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Статус</value>
+    <comment>Translate into Macedonian: Status
+Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Детали</value>
+    <comment>Translate into Macedonian: Details
+Views/Reservations/MyReservations.cshtml: a text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+Views/Reservations/MyReservations.cshtml: button text</comment>
+  </data>
+</root>

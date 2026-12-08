@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Cardholder Name" xml:space="preserve">
+    <value>Cardholder Name</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Card Number" xml:space="preserve">
+    <value>Card Number</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Card number must be 16 digits." xml:space="preserve">
+    <value>Card number must be 16 digits.</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Expiration Date (MM/YY)" xml:space="preserve">
+    <value>Expiration Date (MM/YY)</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Use MM/YY format." xml:space="preserve">
+    <value>Use MM/YY format.</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="CVV" xml:space="preserve">
+    <value>CVV</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="CVV must be 3 or 4 digits." xml:space="preserve">
+    <value>CVV must be 3 or 4 digits.</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Billing Address" xml:space="preserve">
+    <value>Billing Address</value>
+    <comment>ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+</root>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Admin Dashboard" xml:space="preserve">
+    <value>Админ Табла</value>
+    <comment>Translate into Macedonian: Admin Dashboard
+      Views/Home/AdminDashboard.cshtml: page title</comment>
+  </data>
+  <data name="Movies &amp; Screenings" xml:space="preserve">
+    <value>Филмови &amp; Проекции</value>
+    <comment>Translate into Macedonian: Movies &amp; Screenings
+      Views/Home/AdminDashboard.cshtml: h5 text</comment>
+  </data>
+  <data name="Total Movies" xml:space="preserve">
+    <value>Вкупно филмови</value>
+    <comment>Translate into Macedonian: Total Movies
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Now Showing" xml:space="preserve">
+    <value>Моментално во кино</value>
+    <comment>Translate into Macedonian: Now Showing
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Coming Soon" xml:space="preserve">
+    <value>Наскоро</value>
+    <comment>Translate into Macedonian: Coming Soon
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Screenings" xml:space="preserve">
+    <value>Проекции</value>
+    <comment>Translate into Macedonian: Screenings
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Reservations" xml:space="preserve">
+    <value>Резервации</value>
+    <comment>Translate into Macedonian: Reservations
+      Views/Home/AdminDashboard.cshtml: h5 text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Вкупно</value>
+    <comment>Translate into Macedonian: Total
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Потврдено</value>
+    <comment>Translate into Macedonian: Confirmed
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>Откажано</value>
+    <comment>Translate into Macedonian: Cancelled
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="System &amp; Content" xml:space="preserve">
+    <value>Систем &amp; Содржина</value>
+    <comment>Translate into Macedonian: System &amp; Content
+      Views/Home/AdminDashboard.cshtml: h5 text</comment>
+  </data>
+  <data name="Cinema Halls" xml:space="preserve">
+    <value>Кино Сали</value>
+    <comment>Translate into Macedonian: Cinema Halls
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Жанрови</value>
+    <comment>Translate into Macedonian: Genres
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Published News" xml:space="preserve">
+    <value>Објавени новости</value>
+    <comment>Translate into Macedonian: Published News
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Unread Messages" xml:space="preserve">
+    <value>Не прочитани пораки</value>
+    <comment>Translate into Macedonian: Unread Messages
+      Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+</root>

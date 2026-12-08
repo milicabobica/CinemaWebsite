@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Reservation Details" xml:space="preserve">
+    <value>Reservation Details</value>
+    <comment>Views/Reservations/Details.cshtml: page title</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Movie</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Hall</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Screening</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Seats</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Tickets</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+    <comment>Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+    <comment>Views/Reservations/Details.cshtml: a text</comment>
+  </data>
+  <data name="Cancel Reservation" xml:space="preserve">
+    <value>Cancel Reservation</value>
+    <comment>Views/Reservations/Details.cshtml: button text</comment>
+  </data>
+  <data name="Reservation confirmed!" xml:space="preserve">
+    <value>Reservation confirmed!</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Your booking details are ready." xml:space="preserve">
+    <value>Your booking details are ready.</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Paid" xml:space="preserve">
+    <value>Paid</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="This reservation expired" xml:space="preserve">
+    <value>This reservation expired</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="The payment window closed and the seats have been released." xml:space="preserve">
+    <value>The payment window closed and the seats have been released.</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expired</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Reservation cancelled" xml:space="preserve">
+    <value>Reservation cancelled</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="This booking is no longer valid and the seats have been released." xml:space="preserve">
+    <value>This booking is no longer valid and the seats have been released.</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Complete your payment" xml:space="preserve">
+    <value>Complete your payment</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Your seats are being held — finish payment before the hold expires." xml:space="preserve">
+    <value>Your seats are being held — finish payment before the hold expires.</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Awaiting payment" xml:space="preserve">
+    <value>Awaiting payment</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="No seats assigned" xml:space="preserve">
+    <value>No seats assigned</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Row {0}, Seat {1}" xml:space="preserve">
+    <value>Row {0}, Seat {1}</value>
+    <comment>Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

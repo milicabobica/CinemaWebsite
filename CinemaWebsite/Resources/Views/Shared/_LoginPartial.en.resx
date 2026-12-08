@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Manage" xml:space="preserve">
+    <value>Manage</value>
+    <comment>Views/Shared/_LoginPartial.cshtml: a title</comment>
+  </data>
+  <data name="Hello {0}!" xml:space="preserve">
+    <value>Hello {0}!</value>
+    <comment>Views/Shared/_LoginPartial.cshtml: a text. Dynamic values: {0} = @User.Identity?.Name</comment>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Logout</value>
+    <comment>Views/Shared/_LoginPartial.cshtml: button text</comment>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Sign In</value>
+    <comment>Views/Shared/_LoginPartial.cshtml: a text</comment>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Login</value>
+    <comment>Views/Shared/_LoginPartial.cshtml: a text</comment>
+  </data>
+</root>

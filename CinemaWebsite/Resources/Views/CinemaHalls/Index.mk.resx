@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Cinema Halls" xml:space="preserve">
+    <value>Кино Сали</value>
+    <comment>Translate into Macedonian: Cinema Halls
+      Views/CinemaHalls/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Create hall" xml:space="preserve">
+    <value>+ Создади Сала</value>
+    <comment>Translate into Macedonian: + Create hall
+      Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+  <data name="No cinema halls found." xml:space="preserve">
+    <value>Нема пронајдено кино сали.</value>
+    <comment>Translate into Macedonian: No cinema halls found.
+      Views/CinemaHalls/Index.cshtml: p text</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Име</value>
+    <comment>Translate into Macedonian: Name
+      Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Број</value>
+    <comment>Translate into Macedonian: Number
+      Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Капацитет</value>
+    <comment>Translate into Macedonian: Capacity
+      Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Тип</value>
+    <comment>Translate into Macedonian: Type
+      Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Слободно</value>
+    <comment>Translate into Macedonian: Available
+      Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="{0} seats" xml:space="preserve">
+    <value>{0} седишта</value>
+    <comment>Translate into Macedonian: {0} seats
+      Views/CinemaHalls/Index.cshtml: td text. Dynamic values: {0} = @h.Capacity</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Да</value>
+    <comment>Translate into Macedonian: Yes
+      Views/CinemaHalls/Index.cshtml: span text</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Не</value>
+    <comment>Translate into Macedonian: No
+      Views/CinemaHalls/Index.cshtml: span text</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Детали</value>
+    <comment>Translate into Macedonian: Details
+      Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+      Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+      Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+</root>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="We use cookies to keep you signed in and hold your seat selection. See our" xml:space="preserve">
+    <value>Користиме колачиња за да останете најавени и да го зачуваме вашиот избор на седишта. Погледнете ја нашата</value>
+    <comment>Translate into Macedonian: We use cookies to keep you signed in and hold your seat selection. See our
+Views/Shared/_CookieConsent.cshtml: p text</comment>
+  </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Политика за приватност</value>
+    <comment>Translate into Macedonian: Privacy Policy
+Views/Shared/_CookieConsent.cshtml: a text</comment>
+  </data>
+  <data name="for details." xml:space="preserve">
+    <value>за повеќе детали.</value>
+    <comment>Translate into Macedonian: for details.
+Views/Shared/_CookieConsent.cshtml: p text</comment>
+  </data>
+  <data name="Necessary only" xml:space="preserve">
+    <value>Само неопходните</value>
+    <comment>Translate into Macedonian: Necessary only
+Views/Shared/_CookieConsent.cshtml: button text</comment>
+  </data>
+  <data name="Accept all" xml:space="preserve">
+    <value>Прифати ги сите</value>
+    <comment>Translate into Macedonian: Accept all
+Views/Shared/_CookieConsent.cshtml: button text</comment>
+  </data>
+</root>

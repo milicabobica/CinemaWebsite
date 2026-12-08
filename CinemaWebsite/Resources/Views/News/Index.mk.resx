@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="News" xml:space="preserve">
+    <value>Новости</value>
+    <comment>Translate into Macedonian: News
+Views/News/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Create article" xml:space="preserve">
+    <value>+ Создади статија</value>
+    <comment>Translate into Macedonian: + Create article
+Views/News/Index.cshtml: a text</comment>
+  </data>
+  <data name="No news articles yet." xml:space="preserve">
+    <value>Сè уште нема новости.</value>
+    <comment>Translate into Macedonian: No news articles yet.
+Views/News/Index.cshtml: p text</comment>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Нацрт</value>
+    <comment>Translate into Macedonian: Draft
+Views/News/Index.cshtml: span text</comment>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Објавено</value>
+    <comment>Translate into Macedonian: Published
+Views/News/Index.cshtml: span text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+Views/News/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+Views/News/Index.cshtml: a text</comment>
+  </data>
+</root>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Movies" xml:space="preserve">
+    <value>Movies</value>
+    <comment>Views/Movies/Index.cshtml: page title</comment>
+  </data>
+  <data name="Browse Movies" xml:space="preserve">
+    <value>Browse Movies</value>
+    <comment>Views/Movies/Index.cshtml: h1 text</comment>
+  </data>
+  <data name="+ Create Movie" xml:space="preserve">
+    <value>+ Create Movie</value>
+    <comment>Views/Movies/Index.cshtml: a text</comment>
+  </data>
+  <data name="🔍 Search movies…" xml:space="preserve">
+    <value>🔍 Search movies…</value>
+    <comment>Views/Movies/Index.cshtml: input placeholder</comment>
+  </data>
+  <data name="🌐 Language" xml:space="preserve">
+    <value>🌐 Language</value>
+    <comment>Views/Movies/Index.cshtml: input placeholder</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+    <comment>Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Now showing" xml:space="preserve">
+    <value>Now showing</value>
+    <comment>Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Coming soon" xml:space="preserve">
+    <value>Coming soon</value>
+    <comment>Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Any day" xml:space="preserve">
+    <value>Any day</value>
+    <comment>Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="All genres" xml:space="preserve">
+    <value>All genres</value>
+    <comment>Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+    <comment>Views/Movies/Index.cshtml: button text</comment>
+  </data>
+  <data name="No movies found" xml:space="preserve">
+    <value>No movies found</value>
+    <comment>Views/Movies/Index.cshtml: h5 text</comment>
+  </data>
+  <data name="Try adjusting your filters or search query." xml:space="preserve">
+    <value>Try adjusting your filters or search query.</value>
+    <comment>Views/Movies/Index.cshtml: p text</comment>
+  </data>
+  <data name="Clear filters" xml:space="preserve">
+    <value>Clear filters</value>
+    <comment>Views/Movies/Index.cshtml: a text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>{0} poster</value>
+    <comment>Views/Movies/Index.cshtml: img alt. Dynamic values: {0} = @item.Title</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/Movies/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/Movies/Index.cshtml: a text</comment>
+  </data>
+</root>

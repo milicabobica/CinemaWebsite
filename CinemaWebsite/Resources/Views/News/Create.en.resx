@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Article" xml:space="preserve">
+    <value>Create Article</value>
+    <comment>Views/News/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/News/Create.cshtml: a text</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title</value>
+    <comment>Views/News/Create.cshtml: label for Title</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Summary</value>
+    <comment>Views/News/Create.cshtml: label for Summary</comment>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>Content</value>
+    <comment>Views/News/Create.cshtml: label for Content</comment>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Author</value>
+    <comment>Views/News/Create.cshtml: label for Author</comment>
+  </data>
+  <data name="PublishedDate" xml:space="preserve">
+    <value>PublishedDate</value>
+    <comment>Views/News/Create.cshtml: label for PublishedDate</comment>
+  </data>
+  <data name="IsPublished" xml:space="preserve">
+    <value>IsPublished</value>
+    <comment>Views/News/Create.cshtml: label for IsPublished</comment>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Published</value>
+    <comment>Views/News/Create.cshtml: label text</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Views/News/Create.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Views/News/Create.cshtml: a text</comment>
+  </data>
+</root>

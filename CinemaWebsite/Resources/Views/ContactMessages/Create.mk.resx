@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Contact Us" xml:space="preserve">
+    <value>Контактирај не</value>
+    <comment>Translate into Macedonian: Contact Us
+      Views/ContactMessages/Create.cshtml: h3 text</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Име</value>
+    <comment>Translate into Macedonian: Name
+      Views/ContactMessages/Create.cshtml: label for Name</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Емаил</value>
+    <comment>Translate into Macedonian: Email
+      Views/ContactMessages/Create.cshtml: label for Email</comment>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Наслов</value>
+    <comment>Translate into Macedonian: Subject
+      Views/ContactMessages/Create.cshtml: label for Subject</comment>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Порака</value>
+    <comment>Translate into Macedonian: Message
+      Views/ContactMessages/Create.cshtml: label for Message</comment>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Испрати</value>
+    <comment>Translate into Macedonian: Send
+      Views/ContactMessages/Create.cshtml: button text</comment>
+  </data>
+</root>

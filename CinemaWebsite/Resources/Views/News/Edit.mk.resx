@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Edit Article" xml:space="preserve">
+    <value>Промени статија</value>
+    <comment>Translate into Macedonian: Edit Article
+Views/News/Edit.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Назад</value>
+    <comment>Translate into Macedonian: ← Back
+Views/News/Edit.cshtml: a text</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Наслов</value>
+    <comment>Translate into Macedonian: Title
+Views/News/Edit.cshtml: label for Title</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Краток преглед</value>
+    <comment>Translate into Macedonian: Summary
+Views/News/Edit.cshtml: label for Summary</comment>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>Содржина</value>
+    <comment>Translate into Macedonian: Content
+Views/News/Edit.cshtml: label for Content</comment>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Автор</value>
+    <comment>Translate into Macedonian: Author
+Views/News/Edit.cshtml: label for Author</comment>
+  </data>
+  <data name="PublishedDate" xml:space="preserve">
+    <value>Датум на објавување</value>
+    <comment>Translate into Macedonian: PublishedDate
+Views/News/Edit.cshtml: label for PublishedDate</comment>
+  </data>
+  <data name="IsPublished" xml:space="preserve">
+    <value>Објавено</value>
+    <comment>Translate into Macedonian: IsPublished
+Views/News/Edit.cshtml: label for IsPublished</comment>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Објавено</value>
+    <comment>Translate into Macedonian: Published
+Views/News/Edit.cshtml: label text</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зачувај</value>
+    <comment>Translate into Macedonian: Save
+Views/News/Edit.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+Views/News/Edit.cshtml: a text</comment>
+  </data>
+</root>

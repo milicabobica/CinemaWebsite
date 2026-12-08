@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="News" xml:space="preserve">
+    <value>News</value>
+    <comment>Views/News/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Create article" xml:space="preserve">
+    <value>+ Create article</value>
+    <comment>Views/News/Index.cshtml: a text</comment>
+  </data>
+  <data name="No news articles yet." xml:space="preserve">
+    <value>No news articles yet.</value>
+    <comment>Views/News/Index.cshtml: p text</comment>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draft</value>
+    <comment>Views/News/Index.cshtml: span text</comment>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Published</value>
+    <comment>Views/News/Index.cshtml: span text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/News/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/News/Index.cshtml: a text</comment>
+  </data>
+</root>

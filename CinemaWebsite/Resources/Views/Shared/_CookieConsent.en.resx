@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="We use cookies to keep you signed in and hold your seat selection. See our" xml:space="preserve">
+    <value>We use cookies to keep you signed in and hold your seat selection. See our</value>
+    <comment>Views/Shared/_CookieConsent.cshtml: p text</comment>
+  </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Privacy Policy</value>
+    <comment>Views/Shared/_CookieConsent.cshtml: a text</comment>
+  </data>
+  <data name="for details." xml:space="preserve">
+    <value>for details.</value>
+    <comment>Views/Shared/_CookieConsent.cshtml: p text</comment>
+  </data>
+  <data name="Necessary only" xml:space="preserve">
+    <value>Necessary only</value>
+    <comment>Views/Shared/_CookieConsent.cshtml: button text</comment>
+  </data>
+  <data name="Accept all" xml:space="preserve">
+    <value>Accept all</value>
+    <comment>Views/Shared/_CookieConsent.cshtml: button text</comment>
+  </data>
+</root>

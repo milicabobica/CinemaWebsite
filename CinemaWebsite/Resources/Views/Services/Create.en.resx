@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Service" xml:space="preserve">
+    <value>Create Service</value>
+    <comment>Views/Services/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/Services/Create.cshtml: a text</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+    <comment>Views/Services/Create.cshtml: label for Name</comment>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+    <comment>Views/Services/Create.cshtml: label for Description</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Views/Services/Create.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Views/Services/Create.cshtml: a text</comment>
+  </data>
+</root>

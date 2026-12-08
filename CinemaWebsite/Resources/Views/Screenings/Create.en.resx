@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Screening" xml:space="preserve">
+    <value>Create Screening</value>
+    <comment>Views/Screenings/Create.cshtml: h3 text</comment>
+  </data>
+  <data name="MovieId" xml:space="preserve">
+    <value>MovieId</value>
+    <comment>Views/Screenings/Create.cshtml: label for MovieId</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Movie</value>
+    <comment>Views/Screenings/Create.cshtml: label text</comment>
+  </data>
+  <data name="CinemaHallId" xml:space="preserve">
+    <value>CinemaHallId</value>
+    <comment>Views/Screenings/Create.cshtml: label for CinemaHallId</comment>
+  </data>
+  <data name="Cinema Hall" xml:space="preserve">
+    <value>Cinema Hall</value>
+    <comment>Views/Screenings/Create.cshtml: label text</comment>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>StartTime</value>
+    <comment>Views/Screenings/Create.cshtml: label for StartTime</comment>
+  </data>
+  <data name="Start Time (Skopje time)" xml:space="preserve">
+    <value>Start Time (Skopje time)</value>
+    <comment>Views/Screenings/Create.cshtml: label text</comment>
+  </data>
+  <data name="End time is calculated automatically from start time + movie duration." xml:space="preserve">
+    <value>End time is calculated automatically from start time + movie duration.</value>
+    <comment>Views/Screenings/Create.cshtml: div text</comment>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>Price</value>
+    <comment>Views/Screenings/Create.cshtml: label for Price</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+    <comment>Views/Screenings/Create.cshtml: label for Language</comment>
+  </data>
+  <data name="SubtitleLanguage" xml:space="preserve">
+    <value>SubtitleLanguage</value>
+    <comment>Views/Screenings/Create.cshtml: label for SubtitleLanguage</comment>
+  </data>
+  <data name="Subtitle Language" xml:space="preserve">
+    <value>Subtitle Language</value>
+    <comment>Views/Screenings/Create.cshtml: label text</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Views/Screenings/Create.cshtml: button text</comment>
+  </data>
+</root>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Admin Dashboard" xml:space="preserve">
+    <value>Admin Dashboard</value>
+    <comment>Views/Home/AdminDashboard.cshtml: page title</comment>
+  </data>
+  <data name="Movies &amp; Screenings" xml:space="preserve">
+    <value>Movies &amp; Screenings</value>
+    <comment>Views/Home/AdminDashboard.cshtml: h5 text</comment>
+  </data>
+  <data name="Total Movies" xml:space="preserve">
+    <value>Total Movies</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Now Showing" xml:space="preserve">
+    <value>Now Showing</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Coming Soon" xml:space="preserve">
+    <value>Coming Soon</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Screenings" xml:space="preserve">
+    <value>Screenings</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Reservations" xml:space="preserve">
+    <value>Reservations</value>
+    <comment>Views/Home/AdminDashboard.cshtml: h5 text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Confirmed</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="System &amp; Content" xml:space="preserve">
+    <value>System &amp; Content</value>
+    <comment>Views/Home/AdminDashboard.cshtml: h5 text</comment>
+  </data>
+  <data name="Cinema Halls" xml:space="preserve">
+    <value>Cinema Halls</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Genres</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Published News" xml:space="preserve">
+    <value>Published News</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+  <data name="Unread Messages" xml:space="preserve">
+    <value>Unread Messages</value>
+    <comment>Views/Home/AdminDashboard.cshtml: span text</comment>
+  </data>
+</root>

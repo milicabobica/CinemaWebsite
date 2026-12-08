@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="All Reservations" xml:space="preserve">
+    <value>All Reservations</value>
+    <comment>Views/Reservations/Index.cshtml: page title</comment>
+  </data>
+  <data name="No reservations found." xml:space="preserve">
+    <value>No reservations found.</value>
+    <comment>Views/Reservations/Index.cshtml: p text</comment>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>User</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Movie</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Screening</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Seats</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Tickets</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+    <comment>Views/Reservations/Index.cshtml: th text</comment>
+  </data>
+</root>

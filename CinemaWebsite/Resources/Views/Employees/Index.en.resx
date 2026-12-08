@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Employees" xml:space="preserve">
+    <value>Employees</value>
+    <comment>Views/Employees/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Add employee" xml:space="preserve">
+    <value>+ Add employee</value>
+    <comment>Views/Employees/Index.cshtml: a text</comment>
+  </data>
+  <data name="No employees found." xml:space="preserve">
+    <value>No employees found.</value>
+    <comment>Views/Employees/Index.cshtml: p text</comment>
+  </data>
+  <data name="Photo of {0} {1}" xml:space="preserve">
+    <value>Photo of {0} {1}</value>
+    <comment>Views/Employees/Index.cshtml: img alt. Dynamic values: {0} = @e.FirstName; {1} = @e.LastName</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+    <comment>Views/Employees/Index.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/Employees/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/Employees/Index.cshtml: a text</comment>
+  </data>
+</root>

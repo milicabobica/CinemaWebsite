@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Payment" xml:space="preserve">
+    <value>Плаќање</value>
+    <comment>Translate into Macedonian: Payment
+Views/Reservations/Payment.cshtml: page title</comment>
+  </data>
+  <data name="Confirm and pay" xml:space="preserve">
+    <value>Потврди и плати</value>
+    <comment>Translate into Macedonian: Confirm and pay
+Views/Reservations/Payment.cshtml: h1 text</comment>
+  </data>
+  <data name="Complete payment to finalize your reservation." xml:space="preserve">
+    <value>Завршете го плаќањето за да ја потврдите резервацијата.</value>
+    <comment>Translate into Macedonian: Complete payment to finalize your reservation.
+Views/Reservations/Payment.cshtml: p text</comment>
+  </data>
+  <data name="Your seats are held for" xml:space="preserve">
+    <value>Вашите седишта се задржани уште</value>
+    <comment>Translate into Macedonian: Your seats are held for
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Емаил</value>
+    <comment>Translate into Macedonian: Email
+Views/Reservations/Payment.cshtml: label for Email</comment>
+  </data>
+  <data name="Using your account email." xml:space="preserve">
+    <value>Се користи емаил адресата од вашата корисничка сметка.</value>
+    <comment>Translate into Macedonian: Using your account email.
+Views/Reservations/Payment.cshtml: div text</comment>
+  </data>
+  <data name="Cardholder Name" xml:space="preserve">
+    <value>Име на сопственикот на картичката</value>
+    <comment>Translate into Macedonian: Cardholder Name
+Views/Reservations/Payment.cshtml: label for CardholderName</comment>
+  </data>
+  <data name="Card Number" xml:space="preserve">
+    <value>Број на картичката</value>
+    <comment>Translate into Macedonian: Card Number
+Views/Reservations/Payment.cshtml: label for CardNumber</comment>
+  </data>
+  <data name="Expiration Date (MM/YY)" xml:space="preserve">
+    <value>Датум на истекување (MM/YY)</value>
+    <comment>Translate into Macedonian: Expiration Date (MM/YY)
+Views/Reservations/Payment.cshtml: label for ExpirationDate</comment>
+  </data>
+  <data name="MM/YY" xml:space="preserve">
+    <value>MM/YY</value>
+    <comment>Translate into Macedonian: MM/YY
+Views/Reservations/Payment.cshtml: input placeholder</comment>
+  </data>
+  <data name="CVV" xml:space="preserve">
+    <value>CVV</value>
+    <comment>Translate into Macedonian: CVV
+Views/Reservations/Payment.cshtml: label for Cvv</comment>
+  </data>
+  <data name="Billing Address" xml:space="preserve">
+    <value>Адреса за наплата</value>
+    <comment>Translate into Macedonian: Billing Address
+Views/Reservations/Payment.cshtml: label for BillingAddress</comment>
+  </data>
+  <data name="Reservation summary" xml:space="preserve">
+    <value>Преглед на резервацијата</value>
+    <comment>Translate into Macedonian: Reservation summary
+Views/Reservations/Payment.cshtml: h2 text</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Филм</value>
+    <comment>Translate into Macedonian: Movie
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Сала</value>
+    <comment>Translate into Macedonian: Hall
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Проекција</value>
+    <comment>Translate into Macedonian: Screening
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Седишта</value>
+    <comment>Translate into Macedonian: Seats
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Статус</value>
+    <comment>Translate into Macedonian: Status
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Pending payment" xml:space="preserve">
+    <value>Се чека плаќање</value>
+    <comment>Translate into Macedonian: Pending payment
+Views/Reservations/Payment.cshtml: strong text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Вкупно</value>
+    <comment>Translate into Macedonian: Total
+Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Row {0}, Seat {1}" xml:space="preserve">
+    <value>Ред {0}, седиште {1}</value>
+    <comment>Translate into Macedonian: Row {0}, Seat {1}
+Views/Reservations/Payment.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

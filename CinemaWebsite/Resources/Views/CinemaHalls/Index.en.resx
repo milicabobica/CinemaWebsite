@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Cinema Halls" xml:space="preserve">
+    <value>Cinema Halls</value>
+    <comment>Views/CinemaHalls/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Create hall" xml:space="preserve">
+    <value>+ Create hall</value>
+    <comment>Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+  <data name="No cinema halls found." xml:space="preserve">
+    <value>No cinema halls found.</value>
+    <comment>Views/CinemaHalls/Index.cshtml: p text</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+    <comment>Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Number</value>
+    <comment>Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Capacity</value>
+    <comment>Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+    <comment>Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Available</value>
+    <comment>Views/CinemaHalls/Index.cshtml: th text</comment>
+  </data>
+  <data name="{0} seats" xml:space="preserve">
+    <value>{0} seats</value>
+    <comment>Views/CinemaHalls/Index.cshtml: td text. Dynamic values: {0} = @h.Capacity</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>Views/CinemaHalls/Index.cshtml: span text</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>Views/CinemaHalls/Index.cshtml: span text</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+    <comment>Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/CinemaHalls/Index.cshtml: a text</comment>
+  </data>
+</root>

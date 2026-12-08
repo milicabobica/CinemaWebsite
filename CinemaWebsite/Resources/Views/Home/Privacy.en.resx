@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Privacy Policy</value>
+    <comment>Views/Home/Privacy.cshtml: page title</comment>
+  </data>
+  <data name="Last updated: {0}" xml:space="preserve">
+    <value>Last updated: {0}</value>
+    <comment>Views/Home/Privacy.cshtml: p text. Dynamic values: {0} = @DateTime.UtcNow.ToString("MMMM yyyy")</comment>
+  </data>
+  <data name="This policy explains what information Motion collects when you browse movies, book tickets, or contact us, why we collect it, and how long we keep it." xml:space="preserve">
+    <value>This policy explains what information Motion collects when you browse movies, book tickets, or contact us, why we collect it, and how long we keep it.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Information we collect" xml:space="preserve">
+    <value>Information we collect</value>
+    <comment>Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="Account information" xml:space="preserve">
+    <value>Account information</value>
+    <comment>Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="If you register for an account, we store your first name, last name, email address, and a securely hashed password. We never store your password in plain text." xml:space="preserve">
+    <value>If you register for an account, we store your first name, last name, email address, and a securely hashed password. We never store your password in plain text.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Reservation and booking information" xml:space="preserve">
+    <value>Reservation and booking information</value>
+    <comment>Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="When you reserve or book tickets — with or without an account — we store the screening, the seats you selected, the number of tickets, the total price, and an email address to send your booking confirmation to. Guest bookings (made without logging in) are tied to a secure access link rather than an account." xml:space="preserve">
+    <value>When you reserve or book tickets — with or without an account — we store the screening, the seats you selected, the number of tickets, the total price, and an email address to send your booking confirmation to. Guest bookings (made without logging in) are tied to a secure access link rather than an account.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Payment information" xml:space="preserve">
+    <value>Payment information</value>
+    <comment>Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="Card details entered on the payment page (cardholder name, card number, expiration date, CVV, billing address) are used only to process that single payment and are" xml:space="preserve">
+    <value>Card details entered on the payment page (cardholder name, card number, expiration date, CVV, billing address) are used only to process that single payment and are</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="not saved" xml:space="preserve">
+    <value>not saved</value>
+    <comment>Views/Home/Privacy.cshtml: strong text</comment>
+  </data>
+  <data name="to our database afterward." xml:space="preserve">
+    <value>to our database afterward.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Contact messages" xml:space="preserve">
+    <value>Contact messages</value>
+    <comment>Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="If you use our" xml:space="preserve">
+    <value>If you use our</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Contact Us" xml:space="preserve">
+    <value>Contact Us</value>
+    <comment>Views/Home/Privacy.cshtml: a text</comment>
+  </data>
+  <data name="form, we store the name, email address, subject, and message you submit so our team can respond to you." xml:space="preserve">
+    <value>form, we store the name, email address, subject, and message you submit so our team can respond to you.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Cookies" xml:space="preserve">
+    <value>Cookies</value>
+    <comment>Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="We use a small number of cookies: one to keep you signed in, one to remember your language preference, and one to remember your cookie consent choice. These are essential to how the site works. You choose whether to accept optional cookies the first time you visit, via the banner at the bottom of the page." xml:space="preserve">
+    <value>We use a small number of cookies: one to keep you signed in, one to remember your language preference, and one to remember your cookie consent choice. These are essential to how the site works. You choose whether to accept optional cookies the first time you visit, via the banner at the bottom of the page.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Why we use this information" xml:space="preserve">
+    <value>Why we use this information</value>
+    <comment>Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="We use the information above to create and manage your bookings, send booking confirmations, keep your account secure, respond to messages you send us, and keep the site working correctly across visits." xml:space="preserve">
+    <value>We use the information above to create and manage your bookings, send booking confirmations, keep your account secure, respond to messages you send us, and keep the site working correctly across visits.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="How long we keep it" xml:space="preserve">
+    <value>How long we keep it</value>
+    <comment>Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="Account and reservation records are kept for as long as your account is active, so you can view your booking history. Cancelled and expired reservations are kept for record-keeping rather than deleted, so past bookings remain visible in your reservation history. Contact messages are kept until they've been handled." xml:space="preserve">
+    <value>Account and reservation records are kept for as long as your account is active, so you can view your booking history. Cancelled and expired reservations are kept for record-keeping rather than deleted, so past bookings remain visible in your reservation history. Contact messages are kept until they've been handled.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Your rights" xml:space="preserve">
+    <value>Your rights</value>
+    <comment>Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="You can review your reservations at any time from" xml:space="preserve">
+    <value>You can review your reservations at any time from</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="My Reservations" xml:space="preserve">
+    <value>My Reservations</value>
+    <comment>Views/Home/Privacy.cshtml: a text</comment>
+  </data>
+  <data name=". To request a copy of your data, ask us to correct it, or ask us to delete your account, please reach out through the" xml:space="preserve">
+    <value>. To request a copy of your data, ask us to correct it, or ask us to delete your account, please reach out through the</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="page." xml:space="preserve">
+    <value>page.</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Contact</value>
+    <comment>Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="Questions about this policy or your data can be sent through our" xml:space="preserve">
+    <value>Questions about this policy or your data can be sent through our</value>
+    <comment>Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+</root>

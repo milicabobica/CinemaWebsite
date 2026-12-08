@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Reservation Details" xml:space="preserve">
+    <value>Детали за резервацијата</value>
+    <comment>Translate into Macedonian: Reservation Details
+Views/Reservations/Details.cshtml: page title</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Филм</value>
+    <comment>Translate into Macedonian: Movie
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Сала</value>
+    <comment>Translate into Macedonian: Hall
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Проекција</value>
+    <comment>Translate into Macedonian: Screening
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Седишта</value>
+    <comment>Translate into Macedonian: Seats
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Билети</value>
+    <comment>Translate into Macedonian: Tickets
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Статус</value>
+    <comment>Translate into Macedonian: Status
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Вкупно</value>
+    <comment>Translate into Macedonian: Total
+Views/Reservations/Details.cshtml: span text</comment>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Назад</value>
+    <comment>Translate into Macedonian: Back
+Views/Reservations/Details.cshtml: a text</comment>
+  </data>
+  <data name="Cancel Reservation" xml:space="preserve">
+    <value>Откажи резервација</value>
+    <comment>Translate into Macedonian: Cancel Reservation
+Views/Reservations/Details.cshtml: button text</comment>
+  </data>
+  <data name="Reservation confirmed!" xml:space="preserve">
+    <value>Резервацијата е потврдена!</value>
+    <comment>Translate into Macedonian: Reservation confirmed!
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Your booking details are ready." xml:space="preserve">
+    <value>Деталите за вашата резервација се подготвени.</value>
+    <comment>Translate into Macedonian: Your booking details are ready.
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Paid" xml:space="preserve">
+    <value>Платено</value>
+    <comment>Translate into Macedonian: Paid
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="This reservation expired" xml:space="preserve">
+    <value>Оваа резервација истече</value>
+    <comment>Translate into Macedonian: This reservation expired
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="The payment window closed and the seats have been released." xml:space="preserve">
+    <value>Рокот за плаќање истече и седиштата беа ослободени.</value>
+    <comment>Translate into Macedonian: The payment window closed and the seats have been released.
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Истечено</value>
+    <comment>Translate into Macedonian: Expired
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Reservation cancelled" xml:space="preserve">
+    <value>Резервацијата е откажана</value>
+    <comment>Translate into Macedonian: Reservation cancelled
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="This booking is no longer valid and the seats have been released." xml:space="preserve">
+    <value>Оваа резервација повеќе не е важечка и седиштата беа ослободени.</value>
+    <comment>Translate into Macedonian: This booking is no longer valid and the seats have been released.
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>Откажано</value>
+    <comment>Translate into Macedonian: Cancelled
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Complete your payment" xml:space="preserve">
+    <value>Завршете го плаќањето</value>
+    <comment>Translate into Macedonian: Complete your payment
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Your seats are being held — finish payment before the hold expires." xml:space="preserve">
+    <value>Вашите седишта се задржани — завршете го плаќањето пред да истече рокот.</value>
+    <comment>Translate into Macedonian: Your seats are being held — finish payment before the hold expires.
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Awaiting payment" xml:space="preserve">
+    <value>Се чека плаќање</value>
+    <comment>Translate into Macedonian: Awaiting payment
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="No seats assigned" xml:space="preserve">
+    <value>Нема доделени седишта</value>
+    <comment>Translate into Macedonian: No seats assigned
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name="Row {0}, Seat {1}" xml:space="preserve">
+    <value>Ред {0}, седиште {1}</value>
+    <comment>Translate into Macedonian: Row {0}, Seat {1}
+Views/Reservations/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

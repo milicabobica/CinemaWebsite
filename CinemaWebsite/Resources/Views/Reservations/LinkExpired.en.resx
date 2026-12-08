@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Reservation link expired" xml:space="preserve">
+    <value>Reservation link expired</value>
+    <comment>Views/Reservations/LinkExpired.cshtml: page title</comment>
+  </data>
+  <data name="This link has expired" xml:space="preserve">
+    <value>This link has expired</value>
+    <comment>Views/Reservations/LinkExpired.cshtml: h1 text</comment>
+  </data>
+  <data name="For your privacy, guest booking links are available until 24 hours after the screening starts." xml:space="preserve">
+    <value>For your privacy, guest booking links are available until 24 hours after the screening starts.</value>
+    <comment>Views/Reservations/LinkExpired.cshtml: p text</comment>
+  </data>
+  <data name="If you still need help with your booking, please contact us." xml:space="preserve">
+    <value>If you still need help with your booking, please contact us.</value>
+    <comment>Views/Reservations/LinkExpired.cshtml: p text</comment>
+  </data>
+  <data name="Contact us" xml:space="preserve">
+    <value>Contact us</value>
+    <comment>Views/Reservations/LinkExpired.cshtml: a text</comment>
+  </data>
+  <data name="Browse movies" xml:space="preserve">
+    <value>Browse movies</value>
+    <comment>Views/Reservations/LinkExpired.cshtml: a text</comment>
+  </data>
+</root>

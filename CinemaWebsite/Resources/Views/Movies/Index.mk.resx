@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Movies" xml:space="preserve">
+    <value>Филмови</value>
+    <comment>Translate into Macedonian: Movies
+Views/Movies/Index.cshtml: page title</comment>
+  </data>
+  <data name="Browse Movies" xml:space="preserve">
+    <value>Разгледај филмови</value>
+    <comment>Translate into Macedonian: Browse Movies
+Views/Movies/Index.cshtml: h1 text</comment>
+  </data>
+  <data name="+ Create Movie" xml:space="preserve">
+    <value>+ Создади филм</value>
+    <comment>Translate into Macedonian: + Create Movie
+Views/Movies/Index.cshtml: a text</comment>
+  </data>
+  <data name="🔍 Search movies…" xml:space="preserve">
+    <value>🔍 Пребарај филмови…</value>
+    <comment>Translate into Macedonian: 🔍 Search movies…
+Views/Movies/Index.cshtml: input placeholder</comment>
+  </data>
+  <data name="🌐 Language" xml:space="preserve">
+    <value>🌐 Јазик</value>
+    <comment>Translate into Macedonian: 🌐 Language
+Views/Movies/Index.cshtml: input placeholder</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Статус</value>
+    <comment>Translate into Macedonian: Status
+Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Now showing" xml:space="preserve">
+    <value>Моментално во кино</value>
+    <comment>Translate into Macedonian: Now showing
+Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Coming soon" xml:space="preserve">
+    <value>Наскоро</value>
+    <comment>Translate into Macedonian: Coming soon
+Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Any day" xml:space="preserve">
+    <value>Кој било ден</value>
+    <comment>Translate into Macedonian: Any day
+Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="All genres" xml:space="preserve">
+    <value>Сите жанрови</value>
+    <comment>Translate into Macedonian: All genres
+Views/Movies/Index.cshtml: option text</comment>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Филтрирај</value>
+    <comment>Translate into Macedonian: Filter
+Views/Movies/Index.cshtml: button text</comment>
+  </data>
+  <data name="No movies found" xml:space="preserve">
+    <value>Нема пронајдено филмови</value>
+    <comment>Translate into Macedonian: No movies found
+Views/Movies/Index.cshtml: h5 text</comment>
+  </data>
+  <data name="Try adjusting your filters or search query." xml:space="preserve">
+    <value>Обидете се да ги промените филтрите или текстот за пребарување.</value>
+    <comment>Translate into Macedonian: Try adjusting your filters or search query.
+Views/Movies/Index.cshtml: p text</comment>
+  </data>
+  <data name="Clear filters" xml:space="preserve">
+    <value>Исчисти филтри</value>
+    <comment>Translate into Macedonian: Clear filters
+Views/Movies/Index.cshtml: a text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>Постер за {0}</value>
+    <comment>Translate into Macedonian: {0} poster
+Views/Movies/Index.cshtml: img alt. Dynamic values: {0} = @item.Title</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+Views/Movies/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+Views/Movies/Index.cshtml: a text</comment>
+  </data>
+</root>

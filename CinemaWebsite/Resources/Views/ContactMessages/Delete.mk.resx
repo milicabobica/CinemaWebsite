@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Delete Message" xml:space="preserve">
+    <value>Избриши порака</value>
+    <comment>Translate into Macedonian: Delete Message
+      Views/ContactMessages/Delete.cshtml: h3 text</comment>
+  </data>
+  <data name="Delete message from" xml:space="preserve">
+    <value>Избриши порака од</value>
+    <comment>Translate into Macedonian: Delete message from
+      Views/ContactMessages/Delete.cshtml: p text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+      Views/ContactMessages/Delete.cshtml: button text</comment>
+  </data>
+</root>

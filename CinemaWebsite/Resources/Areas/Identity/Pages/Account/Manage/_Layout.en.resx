@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Manage your account" xml:space="preserve">
+    <value>Manage your account</value>
+    <comment>Areas/Identity/Pages/Account/Manage/_Layout.cshtml: h1 text</comment>
+  </data>
+  <data name="Update your profile, email and security settings." xml:space="preserve">
+    <value>Update your profile, email and security settings.</value>
+    <comment>Areas/Identity/Pages/Account/Manage/_Layout.cshtml: p text</comment>
+  </data>
+  <data name="Account settings" xml:space="preserve">
+    <value>Account settings</value>
+    <comment>Areas/Identity/Pages/Account/Manage/_Layout.cshtml: nav aria-label</comment>
+  </data>
+  <data name="Selected account setting" xml:space="preserve">
+    <value>Selected account setting</value>
+    <comment>Areas/Identity/Pages/Account/Manage/_Layout.cshtml: section aria-label</comment>
+  </data>
+</root>

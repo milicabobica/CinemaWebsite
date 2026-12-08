@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="My Reservations" xml:space="preserve">
+    <value>My Reservations</value>
+    <comment>Views/Reservations/MyReservations.cshtml: page title</comment>
+  </data>
+  <data name="You haven't made any reservations yet." xml:space="preserve">
+    <value>You haven't made any reservations yet.</value>
+    <comment>Views/Reservations/MyReservations.cshtml: p text</comment>
+  </data>
+  <data name="Browse movies" xml:space="preserve">
+    <value>Browse movies</value>
+    <comment>Views/Reservations/MyReservations.cshtml: a text</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Movie</value>
+    <comment>Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Screening</value>
+    <comment>Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Seats</value>
+    <comment>Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Tickets</value>
+    <comment>Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+    <comment>Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+    <comment>Views/Reservations/MyReservations.cshtml: th text</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+    <comment>Views/Reservations/MyReservations.cshtml: a text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Views/Reservations/MyReservations.cshtml: button text</comment>
+  </data>
+</root>

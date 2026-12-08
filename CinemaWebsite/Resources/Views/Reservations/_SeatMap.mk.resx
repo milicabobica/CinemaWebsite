@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Seat map" xml:space="preserve">
+    <value>Распоред на седишта</value>
+    <comment>Translate into Macedonian: Seat map
+Views/Reservations/_SeatMap.cshtml: div aria-label</comment>
+  </data>
+  <data name="SCREEN" xml:space="preserve">
+    <value>ЕКРАН</value>
+    <comment>Translate into Macedonian: SCREEN
+Views/Reservations/_SeatMap.cshtml: div text</comment>
+  </data>
+  <data name="Selected:" xml:space="preserve">
+    <value>Избрани:</value>
+    <comment>Translate into Macedonian: Selected:
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Price per seat:" xml:space="preserve">
+    <value>Цена по седиште:</value>
+    <comment>Translate into Macedonian: Price per seat:
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Total:" xml:space="preserve">
+    <value>Вкупно:</value>
+    <comment>Translate into Macedonian: Total:
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Слободно</value>
+    <comment>Translate into Macedonian: Available
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Selected" xml:space="preserve">
+    <value>Избрано</value>
+    <comment>Translate into Macedonian: Selected
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Reserved" xml:space="preserve">
+    <value>Резервирано</value>
+    <comment>Translate into Macedonian: Reserved
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Couple (selected together)" xml:space="preserve">
+    <value>Пар (се избираат заедно)</value>
+    <comment>Translate into Macedonian: Couple (selected together)
+Views/Reservations/_SeatMap.cshtml: span text</comment>
+  </data>
+  <data name="Seat {0}" xml:space="preserve">
+    <value>Седиште {0}</value>
+    <comment>Translate into Macedonian: Seat {0}
+Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name=", couple seat" xml:space="preserve">
+    <value>, седиште за пар</value>
+    <comment>Translate into Macedonian: , couple seat
+Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name=", reserved" xml:space="preserve">
+    <value>, резервирано</value>
+    <comment>Translate into Macedonian: , reserved
+Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+  <data name=", selects both seats" xml:space="preserve">
+    <value>, ги избира двете седишта</value>
+    <comment>Translate into Macedonian: , selects both seats
+Views/Reservations/_SeatMap.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

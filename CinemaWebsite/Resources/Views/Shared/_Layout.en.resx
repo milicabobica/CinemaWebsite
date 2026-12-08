@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Motion — Home" xml:space="preserve">
+    <value>Motion — Home</value>
+    <comment>Views/Shared/_Layout.cshtml: a aria-label</comment>
+  </data>
+  <data name="Motion — Experience Cinema" xml:space="preserve">
+    <value>Motion — Experience Cinema</value>
+    <comment>Views/Shared/_Layout.cshtml: img alt</comment>
+  </data>
+  <data name="Toggle navigation" xml:space="preserve">
+    <value>Toggle navigation</value>
+    <comment>Views/Shared/_Layout.cshtml: button aria-label</comment>
+  </data>
+  <data name="Movies" xml:space="preserve">
+    <value>Movies</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>Services</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>News</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Contact</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Admin Tools" xml:space="preserve">
+    <value>Admin Tools</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Manage Screenings" xml:space="preserve">
+    <value>Manage Screenings</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="All Reservations" xml:space="preserve">
+    <value>All Reservations</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Cinema Halls" xml:space="preserve">
+    <value>Cinema Halls</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Genres</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Employees" xml:space="preserve">
+    <value>Employees</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Inbox" xml:space="preserve">
+    <value>Inbox</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="My Reservations" xml:space="preserve">
+    <value>My Reservations</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Your premium destination for the latest blockbusters and timeless classics. Experience cinema like never before with our state-of-the-art halls and exclusive premieres." xml:space="preserve">
+    <value>Your premium destination for the latest blockbusters and timeless classics. Experience cinema like never before with our state-of-the-art halls and exclusive premieres.</value>
+    <comment>Views/Shared/_Layout.cshtml: p text</comment>
+  </data>
+  <data name="Explore" xml:space="preserve">
+    <value>Explore</value>
+    <comment>Views/Shared/_Layout.cshtml: h6 text</comment>
+  </data>
+  <data name="Now Showing" xml:space="preserve">
+    <value>Now Showing</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Coming Soon" xml:space="preserve">
+    <value>Coming Soon</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Latest News" xml:space="preserve">
+    <value>Latest News</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Our Services" xml:space="preserve">
+    <value>Our Services</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Support" xml:space="preserve">
+    <value>Support</value>
+    <comment>Views/Shared/_Layout.cshtml: h6 text</comment>
+  </data>
+  <data name="Contact Us" xml:space="preserve">
+    <value>Contact Us</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Privacy Policy</value>
+    <comment>Views/Shared/_Layout.cshtml: a text</comment>
+  </data>
+  <data name="© {0} Motion. All rights reserved." xml:space="preserve">
+    <value>© {0} Motion. All rights reserved.</value>
+    <comment>Views/Shared/_Layout.cshtml: p text. Dynamic values: {0} = @DateTime.Now.Year</comment>
+  </data>
+</root>

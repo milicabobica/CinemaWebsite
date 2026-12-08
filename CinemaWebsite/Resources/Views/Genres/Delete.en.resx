@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Delete Genre" xml:space="preserve">
+    <value>Delete Genre</value>
+    <comment>Views/Genres/Delete.cshtml: page title</comment>
+  </data>
+  <data name="Confirm deletion" xml:space="preserve">
+    <value>Confirm deletion</value>
+    <comment>Views/Genres/Delete.cshtml: strong text</comment>
+  </data>
+  <data name="You are about to permanently delete the genre:" xml:space="preserve">
+    <value>You are about to permanently delete the genre:</value>
+    <comment>Views/Genres/Delete.cshtml: p text</comment>
+  </data>
+  <data name="This action cannot be undone." xml:space="preserve">
+    <value>This action cannot be undone.</value>
+    <comment>Views/Genres/Delete.cshtml: p text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/Genres/Delete.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Views/Genres/Delete.cshtml: a text</comment>
+  </data>
+</root>

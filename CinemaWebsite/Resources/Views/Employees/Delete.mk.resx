@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Delete Employee" xml:space="preserve">
+    <value>Избриши Вработен</value>
+    <comment>Translate into Macedonian: Delete Employee
+      Views/Employees/Delete.cshtml: page title</comment>
+  </data>
+  <data name="Confirm deletion" xml:space="preserve">
+    <value>Потврди бришење</value>
+    <comment>Translate into Macedonian: Confirm deletion
+      Views/Employees/Delete.cshtml: strong text</comment>
+  </data>
+  <data name="You are about to permanently delete the employee:" xml:space="preserve">
+    <value>Трајно ќе го тргенете овој вработен.</value>
+    <comment>Translate into Macedonian: You are about to permanently delete the employee:
+      Views/Employees/Delete.cshtml: p text</comment>
+  </data>
+  <data name="This action cannot be undone." xml:space="preserve">
+    <value>Оваа акција не може да се поврати.</value>
+    <comment>Translate into Macedonian: This action cannot be undone.
+      Views/Employees/Delete.cshtml: p text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+      Views/Employees/Delete.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+      Views/Employees/Delete.cshtml: a text</comment>
+  </data>
+</root>

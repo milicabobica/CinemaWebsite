@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="← Back to Movies" xml:space="preserve">
+    <value>← Назад кон филмови</value>
+    <comment>Translate into Macedonian: ← Back to Movies
+Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>Постер за {0}</value>
+    <comment>Translate into Macedonian: {0} poster
+Views/Movies/Details.cshtml: img alt. Dynamic values: {0} = @Model.Title</comment>
+  </data>
+  <data name="Director" xml:space="preserve">
+    <value>Режисер</value>
+    <comment>Translate into Macedonian: Director
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Cast" xml:space="preserve">
+    <value>Актерска екипа</value>
+    <comment>Translate into Macedonian: Cast
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Времетраење</value>
+    <comment>Translate into Macedonian: Duration
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="{0} min" xml:space="preserve">
+    <value>{0} мин</value>
+    <comment>Translate into Macedonian: {0} min
+Views/Movies/Details.cshtml: div text. Dynamic values: {0} = @Model.Duration</comment>
+  </data>
+  <data name="Release" xml:space="preserve">
+    <value>Премиера</value>
+    <comment>Translate into Macedonian: Release
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Age Rating" xml:space="preserve">
+    <value>Возрасна категорија</value>
+    <comment>Translate into Macedonian: Age Rating
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Јазик</value>
+    <comment>Translate into Macedonian: Language
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Book Tickets" xml:space="preserve">
+    <value>Резервирај билети</value>
+    <comment>Translate into Macedonian: Book Tickets
+Views/Movies/Details.cshtml: h3 text</comment>
+  </data>
+  <data name="Showing available times for" xml:space="preserve">
+    <value>Достапни термини за</value>
+    <comment>Translate into Macedonian: Showing available times for
+Views/Movies/Details.cshtml: p text</comment>
+  </data>
+  <data name="Select a showtime below." xml:space="preserve">
+    <value>Изберете термин подолу.</value>
+    <comment>Translate into Macedonian: Select a showtime below.
+Views/Movies/Details.cshtml: p text</comment>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Датум</value>
+    <comment>Translate into Macedonian: Date
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Време</value>
+    <comment>Translate into Macedonian: Time
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Сала</value>
+    <comment>Translate into Macedonian: Hall
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Get Tickets" xml:space="preserve">
+    <value>Купи билети</value>
+    <comment>Translate into Macedonian: Get Tickets
+Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="No Screenings Available" xml:space="preserve">
+    <value>Нема достапни проекции</value>
+    <comment>Translate into Macedonian: No Screenings Available
+Views/Movies/Details.cshtml: h5 text</comment>
+  </data>
+  <data name="There are currently no upcoming showtimes scheduled for this movie." xml:space="preserve">
+    <value>Моментално нема закажани претстојни проекции за овој филм.</value>
+    <comment>Translate into Macedonian: There are currently no upcoming showtimes scheduled for this movie.
+Views/Movies/Details.cshtml: p text</comment>
+  </data>
+  <data name="Trailer" xml:space="preserve">
+    <value>Трејлер</value>
+    <comment>Translate into Macedonian: Trailer
+Views/Movies/Details.cshtml: h4 text</comment>
+  </data>
+  <data name="{0} Trailer" xml:space="preserve">
+    <value>Трејлер за {0}</value>
+    <comment>Translate into Macedonian: {0} Trailer
+Views/Movies/Details.cshtml: iframe title. Dynamic values: {0} = @Model.Title</comment>
+  </data>
+  <data name="Watch Trailer on YouTube ↗" xml:space="preserve">
+    <value>Гледај го трејлерот на YouTube ↗</value>
+    <comment>Translate into Macedonian: Watch Trailer on YouTube ↗
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="No trailer available" xml:space="preserve">
+    <value>Нема достапен трејлер</value>
+    <comment>Translate into Macedonian: No trailer available
+Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name=" (Sub: {0})" xml:space="preserve">
+    <value> (Превод: {0})</value>
+    <comment>Translate into Macedonian:  (Sub: {0})
+Views/Movies/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

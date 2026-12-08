@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Edit Screening" xml:space="preserve">
+    <value>Промени проекција</value>
+    <comment>Translate into Macedonian: Edit Screening
+Views/Screenings/Edit.cshtml: h3 text</comment>
+  </data>
+  <data name="MovieId" xml:space="preserve">
+    <value>Филм</value>
+    <comment>Translate into Macedonian: MovieId
+Views/Screenings/Edit.cshtml: label for MovieId</comment>
+  </data>
+  <data name="CinemaHallId" xml:space="preserve">
+    <value>Кино сала</value>
+    <comment>Translate into Macedonian: CinemaHallId
+Views/Screenings/Edit.cshtml: label for CinemaHallId</comment>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>Време на почеток</value>
+    <comment>Translate into Macedonian: StartTime
+Views/Screenings/Edit.cshtml: label for StartTime</comment>
+  </data>
+  <data name="Start Time (Skopje time)" xml:space="preserve">
+    <value>Време на почеток (скопско време)</value>
+    <comment>Translate into Macedonian: Start Time (Skopje time)
+Views/Screenings/Edit.cshtml: label text</comment>
+  </data>
+  <data name="End time is calculated automatically from start time + movie duration." xml:space="preserve">
+    <value>Времето на завршување се пресметува автоматски од времето на почеток + времетраењето на филмот.</value>
+    <comment>Translate into Macedonian: End time is calculated automatically from start time + movie duration.
+Views/Screenings/Edit.cshtml: div text</comment>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>Цена</value>
+    <comment>Translate into Macedonian: Price
+Views/Screenings/Edit.cshtml: label for Price</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Јазик</value>
+    <comment>Translate into Macedonian: Language
+Views/Screenings/Edit.cshtml: label for Language</comment>
+  </data>
+  <data name="SubtitleLanguage" xml:space="preserve">
+    <value>Јазик на превод</value>
+    <comment>Translate into Macedonian: SubtitleLanguage
+Views/Screenings/Edit.cshtml: label for SubtitleLanguage</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зачувај</value>
+    <comment>Translate into Macedonian: Save
+Views/Screenings/Edit.cshtml: button text</comment>
+  </data>
+</root>

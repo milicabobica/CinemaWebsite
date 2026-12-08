@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Screenings" xml:space="preserve">
+    <value>Проекции</value>
+    <comment>Translate into Macedonian: Screenings
+Views/Screenings/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Create screening" xml:space="preserve">
+    <value>+ Создади проекција</value>
+    <comment>Translate into Macedonian: + Create screening
+Views/Screenings/Index.cshtml: a text</comment>
+  </data>
+  <data name="No screenings found." xml:space="preserve">
+    <value>Нема пронајдено проекции.</value>
+    <comment>Translate into Macedonian: No screenings found.
+Views/Screenings/Index.cshtml: p text</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Филм</value>
+    <comment>Translate into Macedonian: Movie
+Views/Screenings/Index.cshtml: th text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Сала</value>
+    <comment>Translate into Macedonian: Hall
+Views/Screenings/Index.cshtml: th text</comment>
+  </data>
+  <data name="Start Time" xml:space="preserve">
+    <value>Време на почеток</value>
+    <comment>Translate into Macedonian: Start Time
+Views/Screenings/Index.cshtml: th text</comment>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>Цена</value>
+    <comment>Translate into Macedonian: Price
+Views/Screenings/Index.cshtml: th text</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Детали</value>
+    <comment>Translate into Macedonian: Details
+Views/Screenings/Index.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+Views/Screenings/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+Views/Screenings/Index.cshtml: a text</comment>
+  </data>
+</root>

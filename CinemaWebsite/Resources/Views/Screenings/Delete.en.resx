@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Delete Screening" xml:space="preserve">
+    <value>Delete Screening</value>
+    <comment>Views/Screenings/Delete.cshtml: h3 text</comment>
+  </data>
+  <data name="Delete screening for" xml:space="preserve">
+    <value>Delete screening for</value>
+    <comment>Views/Screenings/Delete.cshtml: p text</comment>
+  </data>
+  <data name="in" xml:space="preserve">
+    <value>in</value>
+    <comment>Views/Screenings/Delete.cshtml: p text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/Screenings/Delete.cshtml: button text</comment>
+  </data>
+</root>

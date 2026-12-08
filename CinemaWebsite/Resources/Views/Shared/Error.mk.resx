@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Error" xml:space="preserve">
+    <value>Грешка</value>
+    <comment>Translate into Macedonian: Error
+Views/Shared/Error.cshtml: page title</comment>
+  </data>
+  <data name="Error." xml:space="preserve">
+    <value>Грешка.</value>
+    <comment>Translate into Macedonian: Error.
+Views/Shared/Error.cshtml: h1 text</comment>
+  </data>
+  <data name="An error occurred while processing your request." xml:space="preserve">
+    <value>Настана грешка при обработката на вашето барање.</value>
+    <comment>Translate into Macedonian: An error occurred while processing your request.
+Views/Shared/Error.cshtml: h2 text</comment>
+  </data>
+  <data name="Request ID:" xml:space="preserve">
+    <value>Идентификатор на барањето:</value>
+    <comment>Translate into Macedonian: Request ID:
+Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="Development Mode" xml:space="preserve">
+    <value>Развоен режим</value>
+    <comment>Translate into Macedonian: Development Mode
+Views/Shared/Error.cshtml: h3 text</comment>
+  </data>
+  <data name="Swapping to" xml:space="preserve">
+    <value>Префрлувањето во околината</value>
+    <comment>Translate into Macedonian: Swapping to
+Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="Development" xml:space="preserve">
+    <value>Development</value>
+    <comment>Translate into Macedonian: Development
+Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="environment will display more detailed information about the error that occurred." xml:space="preserve">
+    <value>ќе прикаже подетални информации за настанатата грешка.</value>
+    <comment>Translate into Macedonian: environment will display more detailed information about the error that occurred.
+Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="The Development environment shouldn't be enabled for deployed applications." xml:space="preserve">
+    <value>Околината Development не треба да биде овозможена за објавени апликации.</value>
+    <comment>Translate into Macedonian: The Development environment shouldn't be enabled for deployed applications.
+Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="It can result in displaying sensitive information from exceptions to end users. For local debugging, enable the" xml:space="preserve">
+    <value>Тоа може да доведе до прикажување чувствителни информации од исклучоците на крајните корисници. За локално отстранување грешки, овозможете ја околината</value>
+    <comment>Translate into Macedonian: It can result in displaying sensitive information from exceptions to end users. For local debugging, enable the
+Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="environment by setting the" xml:space="preserve">
+    <value>со поставување на променливата на околината</value>
+    <comment>Translate into Macedonian: environment by setting the
+Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="ASPNETCORE_ENVIRONMENT" xml:space="preserve">
+    <value>ASPNETCORE_ENVIRONMENT</value>
+    <comment>Translate into Macedonian: ASPNETCORE_ENVIRONMENT
+Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="environment variable to" xml:space="preserve">
+    <value>на</value>
+    <comment>Translate into Macedonian: environment variable to
+Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="and restarting the app." xml:space="preserve">
+    <value>и повторно стартување на апликацијата.</value>
+    <comment>Translate into Macedonian: and restarting the app.
+Views/Shared/Error.cshtml: p text</comment>
+  </data>
+</root>

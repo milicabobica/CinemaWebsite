@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Политика за приватност</value>
+    <comment>Translate into Macedonian: Privacy Policy
+Views/Home/Privacy.cshtml: page title</comment>
+  </data>
+  <data name="Last updated: {0}" xml:space="preserve">
+    <value>Последно ажурирање: {0}</value>
+    <comment>Translate into Macedonian: Last updated: {0}
+Views/Home/Privacy.cshtml: p text. Dynamic values: {0} = @DateTime.UtcNow.ToString("MMMM yyyy")</comment>
+  </data>
+  <data name="This policy explains what information Motion collects when you browse movies, book tickets, or contact us, why we collect it, and how long we keep it." xml:space="preserve">
+    <value>Оваа политика објаснува кои информации ги собира Motion кога разгледувате филмови, резервирате билети или нè контактирате, зошто ги собираме и колку долго ги чуваме.</value>
+    <comment>Translate into Macedonian: This policy explains what information Motion collects when you browse movies, book tickets, or contact us, why we collect it, and how long we keep it.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Information we collect" xml:space="preserve">
+    <value>Информации што ги собираме</value>
+    <comment>Translate into Macedonian: Information we collect
+Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="Account information" xml:space="preserve">
+    <value>Информации за корисничката сметка</value>
+    <comment>Translate into Macedonian: Account information
+Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="If you register for an account, we store your first name, last name, email address, and a securely hashed password. We never store your password in plain text." xml:space="preserve">
+    <value>Ако се регистрирате, ги чуваме вашето име, презиме, емаил адреса и лозинката во безбедно хеширана форма. Никогаш не ја чуваме вашата лозинка како обичен текст.</value>
+    <comment>Translate into Macedonian: If you register for an account, we store your first name, last name, email address, and a securely hashed password. We never store your password in plain text.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Reservation and booking information" xml:space="preserve">
+    <value>Информации за резервации и купени билети</value>
+    <comment>Translate into Macedonian: Reservation and booking information
+Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="When you reserve or book tickets — with or without an account — we store the screening, the seats you selected, the number of tickets, the total price, and an email address to send your booking confirmation to. Guest bookings (made without logging in) are tied to a secure access link rather than an account." xml:space="preserve">
+    <value>Кога резервирате или купувате билети — со или без корисничка сметка — ги чуваме проекцијата, избраните седишта, бројот на билети, вкупната цена и емаил адресата на која ја испраќаме потврдата за резервацијата. Резервациите како гостин (направени без најава) се поврзани со безбеден линк за пристап наместо со корисничка сметка.</value>
+    <comment>Translate into Macedonian: When you reserve or book tickets — with or without an account — we store the screening, the seats you selected, the number of tickets, the total price, and an email address to send your booking confirmation to. Guest bookings (made without logging in) are tied to a secure access link rather than an account.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Payment information" xml:space="preserve">
+    <value>Информации за плаќање</value>
+    <comment>Translate into Macedonian: Payment information
+Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="Card details entered on the payment page (cardholder name, card number, expiration date, CVV, billing address) are used only to process that single payment and are" xml:space="preserve">
+    <value>Податоците за картичката внесени на страницата за плаќање (име на сопственикот, број на картичката, датум на истекување, CVV, адреса за наплата) се користат само за обработка на тоа плаќање и</value>
+    <comment>Translate into Macedonian: Card details entered on the payment page (cardholder name, card number, expiration date, CVV, billing address) are used only to process that single payment and are
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="not saved" xml:space="preserve">
+    <value>не се зачувуваат</value>
+    <comment>Translate into Macedonian: not saved
+Views/Home/Privacy.cshtml: strong text</comment>
+  </data>
+  <data name="to our database afterward." xml:space="preserve">
+    <value>во нашата база на податоци потоа.</value>
+    <comment>Translate into Macedonian: to our database afterward.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Contact messages" xml:space="preserve">
+    <value>Контакт Пораки</value>
+    <comment>Translate into Macedonian: Contact messages
+Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="If you use our" xml:space="preserve">
+    <value>Ако го користите нашиот формулар</value>
+    <comment>Translate into Macedonian: If you use our
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Contact Us" xml:space="preserve">
+    <value>Контактирај не</value>
+    <comment>Translate into Macedonian: Contact Us
+Views/Home/Privacy.cshtml: a text</comment>
+  </data>
+  <data name="form, we store the name, email address, subject, and message you submit so our team can respond to you." xml:space="preserve">
+    <value>, ги чуваме името, емаил адресата, насловот и пораката што ги испраќате за нашиот тим да може да ви одговори.</value>
+    <comment>Translate into Macedonian: form, we store the name, email address, subject, and message you submit so our team can respond to you.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Cookies" xml:space="preserve">
+    <value>Колачиња</value>
+    <comment>Translate into Macedonian: Cookies
+Views/Home/Privacy.cshtml: h3 text</comment>
+  </data>
+  <data name="We use a small number of cookies: one to keep you signed in, one to remember your language preference, and one to remember your cookie consent choice. These are essential to how the site works. You choose whether to accept optional cookies the first time you visit, via the banner at the bottom of the page." xml:space="preserve">
+    <value>Користиме мал број колачиња: едно за да останете најавени, едно за да го запомниме избраниот јазик и едно за да го запомниме вашиот избор за согласност за колачиња. Тие се неопходни за работата на страницата. При првата посета, преку банерот на дното на страницата, избирате дали ќе ги прифатите изборните колачиња.</value>
+    <comment>Translate into Macedonian: We use a small number of cookies: one to keep you signed in, one to remember your language preference, and one to remember your cookie consent choice. These are essential to how the site works. You choose whether to accept optional cookies the first time you visit, via the banner at the bottom of the page.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Why we use this information" xml:space="preserve">
+    <value>Зошто ги користиме овие информации</value>
+    <comment>Translate into Macedonian: Why we use this information
+Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="We use the information above to create and manage your bookings, send booking confirmations, keep your account secure, respond to messages you send us, and keep the site working correctly across visits." xml:space="preserve">
+    <value>Ги користиме наведените информации за да ги создадеме и управуваме вашите резервации, да испраќаме потврди за резервации, да ја заштитиме вашата корисничка сметка, да одговориме на вашите пораки и да обезбедиме правилно функционирање на страницата при секоја посета.</value>
+    <comment>Translate into Macedonian: We use the information above to create and manage your bookings, send booking confirmations, keep your account secure, respond to messages you send us, and keep the site working correctly across visits.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="How long we keep it" xml:space="preserve">
+    <value>Колку долго ги чуваме</value>
+    <comment>Translate into Macedonian: How long we keep it
+Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="Account and reservation records are kept for as long as your account is active, so you can view your booking history. Cancelled and expired reservations are kept for record-keeping rather than deleted, so past bookings remain visible in your reservation history. Contact messages are kept until they've been handled." xml:space="preserve">
+    <value>Податоците за корисничката сметка и резервациите се чуваат додека вашата сметка е активна, за да можете да ја прегледувате историјата на резервации. Откажаните и истечените резервации се чуваат за евиденција наместо да се бришат, така што претходните резервации остануваат видливи во вашата историја. Контакт пораките се чуваат додека не бидат обработени.</value>
+    <comment>Translate into Macedonian: Account and reservation records are kept for as long as your account is active, so you can view your booking history. Cancelled and expired reservations are kept for record-keeping rather than deleted, so past bookings remain visible in your reservation history. Contact messages are kept until they've been handled.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Your rights" xml:space="preserve">
+    <value>Вашите права</value>
+    <comment>Translate into Macedonian: Your rights
+Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="You can review your reservations at any time from" xml:space="preserve">
+    <value>Можете да ги прегледате вашите резервации во секое време преку</value>
+    <comment>Translate into Macedonian: You can review your reservations at any time from
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="My Reservations" xml:space="preserve">
+    <value>Мои резервации</value>
+    <comment>Translate into Macedonian: My Reservations
+Views/Home/Privacy.cshtml: a text</comment>
+  </data>
+  <data name=". To request a copy of your data, ask us to correct it, or ask us to delete your account, please reach out through the" xml:space="preserve">
+    <value>. За да побарате копија од вашите податоци, нивна исправка или бришење на вашата корисничка сметка, контактирајте нè преку страницата</value>
+    <comment>Translate into Macedonian: . To request a copy of your data, ask us to correct it, or ask us to delete your account, please reach out through the
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="page." xml:space="preserve">
+    <value>.</value>
+    <comment>Translate into Macedonian: page.
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Контакт</value>
+    <comment>Translate into Macedonian: Contact
+Views/Home/Privacy.cshtml: h2 text</comment>
+  </data>
+  <data name="Questions about this policy or your data can be sent through our" xml:space="preserve">
+    <value>Прашања за оваа политика или за вашите податоци можете да испратите преку нашата страница</value>
+    <comment>Translate into Macedonian: Questions about this policy or your data can be sent through our
+Views/Home/Privacy.cshtml: p text</comment>
+  </data>
+</root>

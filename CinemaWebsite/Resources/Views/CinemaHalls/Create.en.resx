@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Hall" xml:space="preserve">
+    <value>Create Hall</value>
+    <comment>Views/CinemaHalls/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/CinemaHalls/Create.cshtml: a text</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+    <comment>Views/CinemaHalls/Create.cshtml: label for Name</comment>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Number</value>
+    <comment>Views/CinemaHalls/Create.cshtml: label for Number</comment>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Capacity</value>
+    <comment>Views/CinemaHalls/Create.cshtml: label for Capacity</comment>
+  </data>
+  <data name="HallType" xml:space="preserve">
+    <value>HallType</value>
+    <comment>Views/CinemaHalls/Create.cshtml: label for HallType</comment>
+  </data>
+  <data name="IsAvailable" xml:space="preserve">
+    <value>IsAvailable</value>
+    <comment>Views/CinemaHalls/Create.cshtml: label for IsAvailable</comment>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Available</value>
+    <comment>Views/CinemaHalls/Create.cshtml: label text</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Views/CinemaHalls/Create.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Views/CinemaHalls/Create.cshtml: a text</comment>
+  </data>
+</root>

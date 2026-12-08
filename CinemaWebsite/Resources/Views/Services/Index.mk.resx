@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Services" xml:space="preserve">
+    <value>Услуги</value>
+    <comment>Translate into Macedonian: Services
+Views/Services/Index.cshtml: page title</comment>
+  </data>
+  <data name="+ Create service" xml:space="preserve">
+    <value>+ Создади услуга</value>
+    <comment>Translate into Macedonian: + Create service
+Views/Services/Index.cshtml: a text</comment>
+  </data>
+  <data name="No services found." xml:space="preserve">
+    <value>Нема пронајдено услуги.</value>
+    <comment>Translate into Macedonian: No services found.
+Views/Services/Index.cshtml: p text</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Детали</value>
+    <comment>Translate into Macedonian: Details
+Views/Services/Index.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+Views/Services/Index.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+Views/Services/Index.cshtml: a text</comment>
+  </data>
+</root>

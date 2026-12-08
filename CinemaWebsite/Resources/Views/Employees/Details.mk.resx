@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Edit" xml:space="preserve">
+    <value>Промени</value>
+    <comment>Translate into Macedonian: Edit
+      Views/Employees/Details.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+      Views/Employees/Details.cshtml: a text</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Назад</value>
+    <comment>Translate into Macedonian: ← Back
+      Views/Employees/Details.cshtml: a text</comment>
+  </data>
+  <data name="Photo of {0} {1}" xml:space="preserve">
+    <value>Слика од {0} {1}</value>
+    <comment>Translate into Macedonian: Photo of {0} {1}
+      Views/Employees/Details.cshtml: img alt. Dynamic values: {0} = @Model.FirstName; {1} = @Model.LastName</comment>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Позиција</value>
+    <comment>Translate into Macedonian: Position
+      Views/Employees/Details.cshtml: div text</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Емаил</value>
+    <comment>Translate into Macedonian: Email
+      Views/Employees/Details.cshtml: div text</comment>
+  </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Не е обезбедено</value>
+    <comment>Translate into Macedonian: Not provided
+      Views/Employees/Details.cshtml: div text</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Телефон</value>
+    <comment>Translate into Macedonian: Phone
+      Views/Employees/Details.cshtml: div text</comment>
+  </data>
+</root>

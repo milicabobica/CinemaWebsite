@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+    <comment>Views/Home/Index.cshtml: page title</comment>
+  </data>
+  <data name="Welcome to" xml:space="preserve">
+    <value>Welcome to</value>
+    <comment>Views/Home/Index.cshtml: h1 text</comment>
+  </data>
+  <data name="Motion" xml:space="preserve">
+    <value>Motion</value>
+    <comment>Views/Home/Index.cshtml: span text</comment>
+  </data>
+  <data name="Experience Cinema" xml:space="preserve">
+    <value>Experience Cinema</value>
+    <comment>Views/Home/Index.cshtml: p text</comment>
+  </data>
+  <data name="Browse movies" xml:space="preserve">
+    <value>Browse movies</value>
+    <comment>Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="Now Showing" xml:space="preserve">
+    <value>Now Showing</value>
+    <comment>Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="Browse all →" xml:space="preserve">
+    <value>Browse all →</value>
+    <comment>Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>{0} poster</value>
+    <comment>Views/Home/Index.cshtml: img alt. Dynamic values: {0} = @m.Title</comment>
+  </data>
+  <data name="Coming Soon" xml:space="preserve">
+    <value>Coming Soon</value>
+    <comment>Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="See schedule →" xml:space="preserve">
+    <value>See schedule →</value>
+    <comment>Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="Latest News" xml:space="preserve">
+    <value>Latest News</value>
+    <comment>Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="All news →" xml:space="preserve">
+    <value>All news →</value>
+    <comment>Views/Home/Index.cshtml: a text</comment>
+  </data>
+  <data name="Our Services" xml:space="preserve">
+    <value>Our Services</value>
+    <comment>Views/Home/Index.cshtml: h3 text</comment>
+  </data>
+  <data name="View all →" xml:space="preserve">
+    <value>View all →</value>
+    <comment>Views/Home/Index.cshtml: a text</comment>
+  </data>
+</root>

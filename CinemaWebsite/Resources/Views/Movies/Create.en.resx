@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Movie" xml:space="preserve">
+    <value>Create Movie</value>
+    <comment>Views/Movies/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/Movies/Create.cshtml: a text</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title</value>
+    <comment>Views/Movies/Create.cshtml: label for Title</comment>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+    <comment>Views/Movies/Create.cshtml: label for Description</comment>
+  </data>
+  <data name="Director" xml:space="preserve">
+    <value>Director</value>
+    <comment>Views/Movies/Create.cshtml: label for Director</comment>
+  </data>
+  <data name="Cast" xml:space="preserve">
+    <value>Cast</value>
+    <comment>Views/Movies/Create.cshtml: label for Cast</comment>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Duration</value>
+    <comment>Views/Movies/Create.cshtml: label for Duration</comment>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>minutes</value>
+    <comment>Views/Movies/Create.cshtml: input placeholder</comment>
+  </data>
+  <data name="ReleaseDate" xml:space="preserve">
+    <value>ReleaseDate</value>
+    <comment>Views/Movies/Create.cshtml: label for ReleaseDate</comment>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Genres</value>
+    <comment>Views/Movies/Create.cshtml: label text</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+    <comment>Views/Movies/Create.cshtml: label for Language</comment>
+  </data>
+  <data name="SubtitleLanguage" xml:space="preserve">
+    <value>SubtitleLanguage</value>
+    <comment>Views/Movies/Create.cshtml: label for SubtitleLanguage</comment>
+  </data>
+  <data name="AgeRating" xml:space="preserve">
+    <value>AgeRating</value>
+    <comment>Views/Movies/Create.cshtml: label for AgeRating</comment>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Rating</value>
+    <comment>Views/Movies/Create.cshtml: label for Rating</comment>
+  </data>
+  <data name="PosterUrl" xml:space="preserve">
+    <value>PosterUrl</value>
+    <comment>Views/Movies/Create.cshtml: label for PosterUrl</comment>
+  </data>
+  <data name="https://…" xml:space="preserve">
+    <value>https://…</value>
+    <comment>Views/Movies/Create.cshtml: input placeholder</comment>
+  </data>
+  <data name="TrailerUrl" xml:space="preserve">
+    <value>TrailerUrl</value>
+    <comment>Views/Movies/Create.cshtml: label for TrailerUrl</comment>
+  </data>
+  <data name="YouTube URL" xml:space="preserve">
+    <value>YouTube URL</value>
+    <comment>Views/Movies/Create.cshtml: input placeholder</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Views/Movies/Create.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Views/Movies/Create.cshtml: a text</comment>
+  </data>
+</root>

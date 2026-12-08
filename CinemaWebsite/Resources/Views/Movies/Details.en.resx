@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="← Back to Movies" xml:space="preserve">
+    <value>← Back to Movies</value>
+    <comment>Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="{0} poster" xml:space="preserve">
+    <value>{0} poster</value>
+    <comment>Views/Movies/Details.cshtml: img alt. Dynamic values: {0} = @Model.Title</comment>
+  </data>
+  <data name="Director" xml:space="preserve">
+    <value>Director</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Cast" xml:space="preserve">
+    <value>Cast</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Duration</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="{0} min" xml:space="preserve">
+    <value>{0} min</value>
+    <comment>Views/Movies/Details.cshtml: div text. Dynamic values: {0} = @Model.Duration</comment>
+  </data>
+  <data name="Release" xml:space="preserve">
+    <value>Release</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Age Rating" xml:space="preserve">
+    <value>Age Rating</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Book Tickets" xml:space="preserve">
+    <value>Book Tickets</value>
+    <comment>Views/Movies/Details.cshtml: h3 text</comment>
+  </data>
+  <data name="Showing available times for" xml:space="preserve">
+    <value>Showing available times for</value>
+    <comment>Views/Movies/Details.cshtml: p text</comment>
+  </data>
+  <data name="Select a showtime below." xml:space="preserve">
+    <value>Select a showtime below.</value>
+    <comment>Views/Movies/Details.cshtml: p text</comment>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Time</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Hall</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="Get Tickets" xml:space="preserve">
+    <value>Get Tickets</value>
+    <comment>Views/Movies/Details.cshtml: a text</comment>
+  </data>
+  <data name="No Screenings Available" xml:space="preserve">
+    <value>No Screenings Available</value>
+    <comment>Views/Movies/Details.cshtml: h5 text</comment>
+  </data>
+  <data name="There are currently no upcoming showtimes scheduled for this movie." xml:space="preserve">
+    <value>There are currently no upcoming showtimes scheduled for this movie.</value>
+    <comment>Views/Movies/Details.cshtml: p text</comment>
+  </data>
+  <data name="Trailer" xml:space="preserve">
+    <value>Trailer</value>
+    <comment>Views/Movies/Details.cshtml: h4 text</comment>
+  </data>
+  <data name="{0} Trailer" xml:space="preserve">
+    <value>{0} Trailer</value>
+    <comment>Views/Movies/Details.cshtml: iframe title. Dynamic values: {0} = @Model.Title</comment>
+  </data>
+  <data name="Watch Trailer on YouTube ↗" xml:space="preserve">
+    <value>Watch Trailer on YouTube ↗</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name="No trailer available" xml:space="preserve">
+    <value>No trailer available</value>
+    <comment>Views/Movies/Details.cshtml: div text</comment>
+  </data>
+  <data name=" (Sub: {0})" xml:space="preserve">
+    <value> (Sub: {0})</value>
+    <comment>Views/Movies/Details.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

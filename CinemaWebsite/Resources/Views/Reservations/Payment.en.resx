@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Payment" xml:space="preserve">
+    <value>Payment</value>
+    <comment>Views/Reservations/Payment.cshtml: page title</comment>
+  </data>
+  <data name="Confirm and pay" xml:space="preserve">
+    <value>Confirm and pay</value>
+    <comment>Views/Reservations/Payment.cshtml: h1 text</comment>
+  </data>
+  <data name="Complete payment to finalize your reservation." xml:space="preserve">
+    <value>Complete payment to finalize your reservation.</value>
+    <comment>Views/Reservations/Payment.cshtml: p text</comment>
+  </data>
+  <data name="Your seats are held for" xml:space="preserve">
+    <value>Your seats are held for</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+    <comment>Views/Reservations/Payment.cshtml: label for Email</comment>
+  </data>
+  <data name="Using your account email." xml:space="preserve">
+    <value>Using your account email.</value>
+    <comment>Views/Reservations/Payment.cshtml: div text</comment>
+  </data>
+  <data name="Cardholder Name" xml:space="preserve">
+    <value>Cardholder Name</value>
+    <comment>Views/Reservations/Payment.cshtml: label for CardholderName</comment>
+  </data>
+  <data name="Card Number" xml:space="preserve">
+    <value>Card Number</value>
+    <comment>Views/Reservations/Payment.cshtml: label for CardNumber</comment>
+  </data>
+  <data name="Expiration Date (MM/YY)" xml:space="preserve">
+    <value>Expiration Date (MM/YY)</value>
+    <comment>Views/Reservations/Payment.cshtml: label for ExpirationDate</comment>
+  </data>
+  <data name="MM/YY" xml:space="preserve">
+    <value>MM/YY</value>
+    <comment>Views/Reservations/Payment.cshtml: input placeholder</comment>
+  </data>
+  <data name="CVV" xml:space="preserve">
+    <value>CVV</value>
+    <comment>Views/Reservations/Payment.cshtml: label for Cvv</comment>
+  </data>
+  <data name="Billing Address" xml:space="preserve">
+    <value>Billing Address</value>
+    <comment>Views/Reservations/Payment.cshtml: label for BillingAddress</comment>
+  </data>
+  <data name="Reservation summary" xml:space="preserve">
+    <value>Reservation summary</value>
+    <comment>Views/Reservations/Payment.cshtml: h2 text</comment>
+  </data>
+  <data name="Movie" xml:space="preserve">
+    <value>Movie</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>Hall</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Screening" xml:space="preserve">
+    <value>Screening</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Seats" xml:space="preserve">
+    <value>Seats</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Pending payment" xml:space="preserve">
+    <value>Pending payment</value>
+    <comment>Views/Reservations/Payment.cshtml: strong text</comment>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+    <comment>Views/Reservations/Payment.cshtml: span text</comment>
+  </data>
+  <data name="Row {0}, Seat {1}" xml:space="preserve">
+    <value>Row {0}, Seat {1}</value>
+    <comment>Views/Reservations/Payment.cshtml: dynamic UI text; preserve placeholders (seat label, or row and seat number in that order)</comment>
+  </data>
+</root>

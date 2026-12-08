@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Reservation link expired" xml:space="preserve">
+    <value>Линкот за резервацијата истече</value>
+    <comment>Translate into Macedonian: Reservation link expired
+Views/Reservations/LinkExpired.cshtml: page title</comment>
+  </data>
+  <data name="This link has expired" xml:space="preserve">
+    <value>Овој линк истече</value>
+    <comment>Translate into Macedonian: This link has expired
+Views/Reservations/LinkExpired.cshtml: h1 text</comment>
+  </data>
+  <data name="For your privacy, guest booking links are available until 24 hours after the screening starts." xml:space="preserve">
+    <value>За заштита на вашата приватност, линковите за резервации како гостин се достапни до 24 часа по почетокот на проекцијата.</value>
+    <comment>Translate into Macedonian: For your privacy, guest booking links are available until 24 hours after the screening starts.
+Views/Reservations/LinkExpired.cshtml: p text</comment>
+  </data>
+  <data name="If you still need help with your booking, please contact us." xml:space="preserve">
+    <value>Ако сè уште ви е потребна помош со резервацијата, контактирајте нè.</value>
+    <comment>Translate into Macedonian: If you still need help with your booking, please contact us.
+Views/Reservations/LinkExpired.cshtml: p text</comment>
+  </data>
+  <data name="Contact us" xml:space="preserve">
+    <value>Контактирај не</value>
+    <comment>Translate into Macedonian: Contact us
+Views/Reservations/LinkExpired.cshtml: a text</comment>
+  </data>
+  <data name="Browse movies" xml:space="preserve">
+    <value>Разгледај филмови</value>
+    <comment>Translate into Macedonian: Browse movies
+Views/Reservations/LinkExpired.cshtml: a text</comment>
+  </data>
+</root>

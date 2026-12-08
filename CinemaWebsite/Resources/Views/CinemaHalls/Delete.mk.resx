@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Delete Hall" xml:space="preserve">
+    <value>Избриши Сала</value>
+    <comment>Translate into Macedonian: Delete Hall
+      Views/CinemaHalls/Delete.cshtml: page title</comment>
+  </data>
+  <data name="Confirm deletion" xml:space="preserve">
+    <value>Потврди бришење</value>
+    <comment>Translate into Macedonian: Confirm deletion
+      Views/CinemaHalls/Delete.cshtml: strong text</comment>
+  </data>
+  <data name="You are about to permanently delete the hall:" xml:space="preserve">
+    <value>Трајно ќе ја избришете салата.</value>
+    <comment>Translate into Macedonian: You are about to permanently delete the hall:
+      Views/CinemaHalls/Delete.cshtml: p text</comment>
+  </data>
+  <data name="{0} (Hall #{1})" xml:space="preserve">
+    <value>{0} (Сала #{1})</value>
+    <comment>Translate into Macedonian: {0} (Hall #{1})
+      Views/CinemaHalls/Delete.cshtml: p text. Dynamic values: {0} = @Model.Name; {1} = @Model.Number</comment>
+  </data>
+  <data name="This action cannot be undone." xml:space="preserve">
+    <value>Оваа акција не може да се поврати.</value>
+    <comment>Translate into Macedonian: This action cannot be undone.
+      Views/CinemaHalls/Delete.cshtml: p text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Избриши</value>
+    <comment>Translate into Macedonian: Delete
+      Views/CinemaHalls/Delete.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+      Views/CinemaHalls/Delete.cshtml: a text</comment>
+  </data>
+</root>

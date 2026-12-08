@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Account" xml:space="preserve">
+    <value>Account</value>
+    <comment>Areas/Identity/Pages/_AuthLayout.cshtml: section aria-label</comment>
+  </data>
+  <data name="Your cinema account" xml:space="preserve">
+    <value>Your cinema account</value>
+    <comment>Areas/Identity/Pages/_AuthLayout.cshtml: span text</comment>
+  </data>
+</root>

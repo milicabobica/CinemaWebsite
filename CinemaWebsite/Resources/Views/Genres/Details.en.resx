@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/Genres/Details.cshtml: a text</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/Genres/Details.cshtml: a text</comment>
+  </data>
+  <data name="No movies in this genre yet." xml:space="preserve">
+    <value>No movies in this genre yet.</value>
+    <comment>Views/Genres/Details.cshtml: p text</comment>
+  </data>
+</root>

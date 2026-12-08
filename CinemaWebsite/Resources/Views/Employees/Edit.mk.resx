@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Edit Employee" xml:space="preserve">
+    <value>Промени Вработен</value>
+    <comment>Translate into Macedonian: Edit Employee
+      Views/Employees/Edit.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Назад</value>
+    <comment>Translate into Macedonian: ← Back
+      Views/Employees/Edit.cshtml: a text</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Име</value>
+    <comment>Translate into Macedonian: FirstName
+      Views/Employees/Edit.cshtml: label for FirstName</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Презиме</value>
+    <comment>Translate into Macedonian: LastName
+      Views/Employees/Edit.cshtml: label for LastName</comment>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Позиција</value>
+    <comment>Translate into Macedonian: Position
+      Views/Employees/Edit.cshtml: label for Position</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Емаил</value>
+    <comment>Translate into Macedonian: Email
+      Views/Employees/Edit.cshtml: label for Email</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Телефон</value>
+    <comment>Translate into Macedonian: Phone
+      Views/Employees/Edit.cshtml: label for Phone</comment>
+  </data>
+  <data name="PhotoUrl" xml:space="preserve">
+    <value>PhotoUrl</value>
+    <comment>Translate into Macedonian: PhotoUrl
+      Views/Employees/Edit.cshtml: label for PhotoUrl</comment>
+  </data>
+  <data name="https://…" xml:space="preserve">
+    <value>https://…</value>
+    <comment>Translate into Macedonian: https://…
+      Views/Employees/Edit.cshtml: input placeholder</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зачувај</value>
+    <comment>Translate into Macedonian: Save
+      Views/Employees/Edit.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+      Views/Employees/Edit.cshtml: a text</comment>
+  </data>
+</root>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Error" xml:space="preserve">
+    <value>Error</value>
+    <comment>Views/Shared/Error.cshtml: page title</comment>
+  </data>
+  <data name="Error." xml:space="preserve">
+    <value>Error.</value>
+    <comment>Views/Shared/Error.cshtml: h1 text</comment>
+  </data>
+  <data name="An error occurred while processing your request." xml:space="preserve">
+    <value>An error occurred while processing your request.</value>
+    <comment>Views/Shared/Error.cshtml: h2 text</comment>
+  </data>
+  <data name="Request ID:" xml:space="preserve">
+    <value>Request ID:</value>
+    <comment>Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="Development Mode" xml:space="preserve">
+    <value>Development Mode</value>
+    <comment>Views/Shared/Error.cshtml: h3 text</comment>
+  </data>
+  <data name="Swapping to" xml:space="preserve">
+    <value>Swapping to</value>
+    <comment>Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="Development" xml:space="preserve">
+    <value>Development</value>
+    <comment>Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="environment will display more detailed information about the error that occurred." xml:space="preserve">
+    <value>environment will display more detailed information about the error that occurred.</value>
+    <comment>Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="The Development environment shouldn't be enabled for deployed applications." xml:space="preserve">
+    <value>The Development environment shouldn't be enabled for deployed applications.</value>
+    <comment>Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="It can result in displaying sensitive information from exceptions to end users. For local debugging, enable the" xml:space="preserve">
+    <value>It can result in displaying sensitive information from exceptions to end users. For local debugging, enable the</value>
+    <comment>Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="environment by setting the" xml:space="preserve">
+    <value>environment by setting the</value>
+    <comment>Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="ASPNETCORE_ENVIRONMENT" xml:space="preserve">
+    <value>ASPNETCORE_ENVIRONMENT</value>
+    <comment>Views/Shared/Error.cshtml: strong text</comment>
+  </data>
+  <data name="environment variable to" xml:space="preserve">
+    <value>environment variable to</value>
+    <comment>Views/Shared/Error.cshtml: p text</comment>
+  </data>
+  <data name="and restarting the app." xml:space="preserve">
+    <value>and restarting the app.</value>
+    <comment>Views/Shared/Error.cshtml: p text</comment>
+  </data>
+</root>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Create Movie" xml:space="preserve">
+    <value>Создади филм</value>
+    <comment>Translate into Macedonian: Create Movie
+Views/Movies/Create.cshtml: page title</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Назад</value>
+    <comment>Translate into Macedonian: ← Back
+Views/Movies/Create.cshtml: a text</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Наслов</value>
+    <comment>Translate into Macedonian: Title
+Views/Movies/Create.cshtml: label for Title</comment>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Опис</value>
+    <comment>Translate into Macedonian: Description
+Views/Movies/Create.cshtml: label for Description</comment>
+  </data>
+  <data name="Director" xml:space="preserve">
+    <value>Режисер</value>
+    <comment>Translate into Macedonian: Director
+Views/Movies/Create.cshtml: label for Director</comment>
+  </data>
+  <data name="Cast" xml:space="preserve">
+    <value>Актерска екипа</value>
+    <comment>Translate into Macedonian: Cast
+Views/Movies/Create.cshtml: label for Cast</comment>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Времетраење</value>
+    <comment>Translate into Macedonian: Duration
+Views/Movies/Create.cshtml: label for Duration</comment>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>минути</value>
+    <comment>Translate into Macedonian: minutes
+Views/Movies/Create.cshtml: input placeholder</comment>
+  </data>
+  <data name="ReleaseDate" xml:space="preserve">
+    <value>Датум на премиера</value>
+    <comment>Translate into Macedonian: ReleaseDate
+Views/Movies/Create.cshtml: label for ReleaseDate</comment>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Жанрови</value>
+    <comment>Translate into Macedonian: Genres
+Views/Movies/Create.cshtml: label text</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Јазик</value>
+    <comment>Translate into Macedonian: Language
+Views/Movies/Create.cshtml: label for Language</comment>
+  </data>
+  <data name="SubtitleLanguage" xml:space="preserve">
+    <value>Јазик на превод</value>
+    <comment>Translate into Macedonian: SubtitleLanguage
+Views/Movies/Create.cshtml: label for SubtitleLanguage</comment>
+  </data>
+  <data name="AgeRating" xml:space="preserve">
+    <value>Возрасна категорија</value>
+    <comment>Translate into Macedonian: AgeRating
+Views/Movies/Create.cshtml: label for AgeRating</comment>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Оценка</value>
+    <comment>Translate into Macedonian: Rating
+Views/Movies/Create.cshtml: label for Rating</comment>
+  </data>
+  <data name="PosterUrl" xml:space="preserve">
+    <value>Линк до постер</value>
+    <comment>Translate into Macedonian: PosterUrl
+Views/Movies/Create.cshtml: label for PosterUrl</comment>
+  </data>
+  <data name="https://…" xml:space="preserve">
+    <value>https://…</value>
+    <comment>Translate into Macedonian: https://…
+Views/Movies/Create.cshtml: input placeholder</comment>
+  </data>
+  <data name="TrailerUrl" xml:space="preserve">
+    <value>Линк до трејлер</value>
+    <comment>Translate into Macedonian: TrailerUrl
+Views/Movies/Create.cshtml: label for TrailerUrl</comment>
+  </data>
+  <data name="YouTube URL" xml:space="preserve">
+    <value>YouTube URL</value>
+    <comment>Translate into Macedonian: YouTube URL
+Views/Movies/Create.cshtml: input placeholder</comment>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зачувај</value>
+    <comment>Translate into Macedonian: Save
+Views/Movies/Create.cshtml: button text</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+    <comment>Translate into Macedonian: Cancel
+Views/Movies/Create.cshtml: a text</comment>
+  </data>
+</root>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- Macedonian translation template: fill each <value> with the Macedonian translation of the English text in its <comment>. Keep each data name unchanged. Preserve numbered placeholders such as {0}, brand names, and technical examples. Empty values are intentional; translate them before enabling these resources in the UI. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Email" xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Email
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Cardholder Name" xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Cardholder Name
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Card Number" xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Card Number
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Card number must be 16 digits." xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Card number must be 16 digits.
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Expiration Date (MM/YY)" xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Expiration Date (MM/YY)
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Use MM/YY format." xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Use MM/YY format.
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="CVV" xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: CVV
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="CVV must be 3 or 4 digits." xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: CVV must be 3 or 4 digits.
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+  <data name="Billing Address" xml:space="preserve">
+    <value />
+    <comment>Translate into Macedonian: Billing Address
+ViewModels\PaymentViewModel.cs: display name or validation message; preserve numbered placeholders</comment>
+  </data>
+</root>

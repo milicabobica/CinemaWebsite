@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- English UI text from the existing application. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+    <comment>Views/Employees/Details.cshtml: a text</comment>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Views/Employees/Details.cshtml: a text</comment>
+  </data>
+  <data name="← Back" xml:space="preserve">
+    <value>← Back</value>
+    <comment>Views/Employees/Details.cshtml: a text</comment>
+  </data>
+  <data name="Photo of {0} {1}" xml:space="preserve">
+    <value>Photo of {0} {1}</value>
+    <comment>Views/Employees/Details.cshtml: img alt. Dynamic values: {0} = @Model.FirstName; {1} = @Model.LastName</comment>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Position</value>
+    <comment>Views/Employees/Details.cshtml: div text</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+    <comment>Views/Employees/Details.cshtml: div text</comment>
+  </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Not provided</value>
+    <comment>Views/Employees/Details.cshtml: div text</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Phone</value>
+    <comment>Views/Employees/Details.cshtml: div text</comment>
+  </data>
+</root>

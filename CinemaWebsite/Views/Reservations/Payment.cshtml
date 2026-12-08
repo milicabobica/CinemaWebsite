@@ -98,7 +98,7 @@
                 </div>
                 <div class="payment-summary-row">
                     <span>@Localizer["Seats"]</span>
-                    <strong>@(Model.Seats.Any() ? string.Join(", ", Model.Seats.Select(s => Localizer["Row {0}, Seat {1}", s.Row, s.Number].Value)) : "-")</strong>
+                    <strong>@(Model.Seats.Any() ? string.Join(", ", Model.Seats.Select(s => Localizer.GetString("Row {0}, Seat {1}", s.Row, s.Number).Value)) : "-")</strong>
                 </div>
                 <div class="payment-summary-row">
                     <span>@Localizer["Status"]</span>

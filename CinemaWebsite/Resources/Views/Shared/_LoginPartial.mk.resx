@@ -29,7 +29,7 @@ Views/Shared/_LoginPartial.cshtml: a text. Dynamic values: {0} = @User.Identity?
 Views/Shared/_LoginPartial.cshtml: button text</comment>
   </data>
   <data name="Sign In" xml:space="preserve">
-    <value>Најави се</value>
+    <value>Регистрирај се</value>
     <comment>Translate into Macedonian: Sign In
 Views/Shared/_LoginPartial.cshtml: a text</comment>
   </data>

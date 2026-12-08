@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="The {0} field is required." xml:space="preserve"><value>Полето {0} е задолжително.</value></data>
+  <data name="The {0} field is not a valid email address." xml:space="preserve"><value>Полето {0} не е валидна емаил адреса.</value></data>
+  <data name="The {0} field is not a valid phone number." xml:space="preserve"><value>Полето {0} не е валиден телефонски број.</value></data>
+  <data name="The field {0} must be a string with a maximum length of {1}." xml:space="preserve"><value>Полето {0} може да содржи најмногу {1} знаци.</value></data>
+  <data name="The field {0} must be between {1} and {2}." xml:space="preserve"><value>Полето {0} мора да биде меѓу {1} и {2}.</value></data>
+  <data name="Cannot delete hall with existing screenings." xml:space="preserve"><value>Не може да се избрише сала со постојни проекции.</value></data>
+  <data name="Your message has been sent." xml:space="preserve"><value>Вашата порака е испратена.</value></data>
+  <data name="Please select at least one genre" xml:space="preserve"><value>Изберете најмалку еден жанр</value></data>
+  <data name="Please select at least one genre." xml:space="preserve"><value>Изберете најмалку еден жанр.</value></data>
+  <data name="This screening has already started" xml:space="preserve"><value>Оваа проекција веќе започна</value></data>
+  <data name="Please select at least one seat." xml:space="preserve"><value>Изберете најмалку едно седиште.</value></data>
+  <data name="Duplicate seat selection detected. Please select seats again." xml:space="preserve"><value>Истото седиште е избрано повеќе пати. Изберете ги седиштата повторно.</value></data>
+  <data name="Email is required." xml:space="preserve"><value>Емаил адресата е задолжителна.</value></data>
+  <data name="Card expiration date is invalid or already expired." xml:space="preserve"><value>Датумот на истекување на картичката е невалиден или веќе истечен.</value></data>
+  <data name="Payment successful. Your ticket will arrive on mail: {0}." xml:space="preserve"><value>Плаќањето е успешно. Вашиот билет ќе пристигне на емаил: {0}.</value></data>
+  <data name="To create a screening, add at least one movie and one available hall first." xml:space="preserve"><value>За да создадете проекција, прво додајте најмалку еден филм и една слободна сала.</value></data>
+  <data name="Cannot create screening because there are no movies or no available halls." xml:space="preserve"><value>Не може да се создаде проекција бидејќи нема филмови или слободни сали.</value></data>
+  <data name="Cannot delete screening with active reservations." xml:space="preserve"><value>Не може да се избрише проекција со активни резервации.</value></data>
+  <data name="Selected movie does not exist." xml:space="preserve"><value>Избраниот филм не постои.</value></data>
+  <data name="Selected hall does not exist." xml:space="preserve"><value>Избраната сала не постои.</value></data>
+  <data name="Selected hall is not available." xml:space="preserve"><value>Избраната сала не е слободна.</value></data>
+  <data name="End time must be after start time." xml:space="preserve"><value>Времето на завршување мора да биде по времето на почеток.</value></data>
+  <data name="Price must be greater than zero." xml:space="preserve"><value>Цената мора да биде поголема од нула.</value></data>
+  <data name="Screening overlaps with another screening in this hall." xml:space="preserve"><value>Проекцијата се преклопува со друга проекција во оваа сала.</value></data>
+  <data name="Selected movie has invalid duration." xml:space="preserve"><value>Избраниот филм има невалидно времетраење.</value></data>
+  <data name="No seats selected." xml:space="preserve"><value>Нема избрано седишта.</value></data>
+  <data name="Screening not found." xml:space="preserve"><value>Проекцијата не е пронајдена.</value></data>
+  <data name="Cannot reserve tickets for past screenings." xml:space="preserve"><value>Не може да се резервираат билети за поминати проекции.</value></data>
+  <data name="One or more selected seats do not exist." xml:space="preserve"><value>Едно или повеќе избрани седишта не постојат.</value></data>
+  <data name="One or more selected seats do not belong to the screening hall." xml:space="preserve"><value>Едно или повеќе избрани седишта не припаѓаат на салата за оваа проекција.</value></data>
+  <data name="One or more selected seats are already reserved." xml:space="preserve"><value>Едно или повеќе избрани седишта веќе се резервирани.</value></data>
+  <data name="Failed to create reservation." xml:space="preserve"><value>Резервацијата не можеше да се создаде.</value></data>
+  <data name="Ticket count must be greater than zero." xml:space="preserve"><value>Бројот на билети мора да биде поголем од нула.</value></data>
+  <data name="Not enough available seats." xml:space="preserve"><value>Нема доволно слободни седишта.</value></data>
+  <data name="Reservation is already cancelled." xml:space="preserve"><value>Резервацијата е веќе откажана.</value></data>
+  <data name="Invalid login attempt." xml:space="preserve"><value>Неуспешна најава.</value></data>
+  <data name="Pending" xml:space="preserve"><value>Се чека плаќање</value></data>
+  <data name="Standard" xml:space="preserve"><value>Стандардна</value></data>
+  <data name="IMAX" xml:space="preserve"><value>IMAX</value></data>
+  <data name="VIP" xml:space="preserve"><value>VIP</value></data>
+  <data name="ThreeD" xml:space="preserve"><value>3D</value></data>
+  <data name="FourDX" xml:space="preserve"><value>4DX</value></data>
+  <data name="Couple" xml:space="preserve"><value>Пар</value></data>
+  <data name="ReservationEmail" xml:space="preserve"><value>Емаил за резервацијата</value></data>
+  <data name="ScreeningId" xml:space="preserve"><value>Проекција</value></data>
+  <data name="ReservationDate" xml:space="preserve"><value>Датум на резервацијата</value></data>
+  <data name="TotalPrice" xml:space="preserve"><value>Вкупна цена</value></data>
+  <data name="EndTime" xml:space="preserve"><value>Време на завршување</value></data>
+  <data name="Row" xml:space="preserve"><value>Ред</value></data>
+  <data name="The value '{0}' is not valid for {1}." xml:space="preserve"><value>Вредноста „{0}“ не е валидна за {1}.</value></data>
+  <data name="The field {0} must be a number." xml:space="preserve"><value>Полето {0} мора да биде број.</value></data>
+  <data name="Paid" xml:space="preserve"><value>Платено</value></data>
+  <data name="Expired" xml:space="preserve"><value>Истечено</value></data>
+  <data name="Cancelled" xml:space="preserve"><value>Откажано</value></data>
+  <data name="Confirmed" xml:space="preserve"><value>Потврдено</value></data>
+  <data name="Awaiting payment" xml:space="preserve"><value>Се чека плаќање</value></data>
+  <data name="Your seats were released because payment wasn't completed in time. Please select seats again." xml:space="preserve"><value>Вашите седишта беа ослободени бидејќи плаќањето не беше завршено навреме. Изберете седишта повторно.</value></data>
+  <data name="An unexpected error occurred." xml:space="preserve"><value>Настана неочекувана грешка.</value></data>
+  <data name="Email '{0}' is already taken." xml:space="preserve"><value>Емаил адресата „{0}“ веќе се користи.</value></data>
+  <data name="Username '{0}' is already taken." xml:space="preserve"><value>Корисничкото име „{0}“ веќе се користи.</value></data>
+  <data name="Email '{0}' is invalid." xml:space="preserve"><value>Емаил адресата „{0}“ е невалидна.</value></data>
+  <data name="Username '{0}' is invalid." xml:space="preserve"><value>Корисничкото име „{0}“ е невалидно.</value></data>
+  <data name="Passwords must be at least {0} characters." xml:space="preserve"><value>Лозинката мора да содржи најмалку {0} знаци.</value></data>
+  <data name="Passwords must use at least {0} different characters." xml:space="preserve"><value>Лозинката мора да содржи најмалку {0} различни знаци.</value></data>
+  <data name="Passwords must have at least one non-alphanumeric character." xml:space="preserve"><value>Лозинката мора да содржи најмалку еден специјален знак.</value></data>
+  <data name="Passwords must have at least one digit ('0'-'9')." xml:space="preserve"><value>Лозинката мора да содржи најмалку една цифра ('0'-'9').</value></data>
+  <data name="Passwords must have at least one lowercase ('a'-'z')." xml:space="preserve"><value>Лозинката мора да содржи најмалку една мала латинична буква ('a'-'z').</value></data>
+  <data name="Passwords must have at least one uppercase ('A'-'Z')." xml:space="preserve"><value>Лозинката мора да содржи најмалку една голема латинична буква ('A'-'Z').</value></data>
+  <data name="Incorrect password." xml:space="preserve"><value>Неточна лозинка.</value></data>
+  <data name="Invalid token." xml:space="preserve"><value>Невалиден токен.</value></data>
+</root>

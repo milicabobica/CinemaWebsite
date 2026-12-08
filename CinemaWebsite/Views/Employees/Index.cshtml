@@ -1,14 +1,14 @@
 @model IEnumerable<CinemaWebsite.Models.Employee>
 
 @{
-    ViewData["Title"] = "Employees";
+    ViewData["Title"] = Localizer["Employees"];
 }
 
 <div class="page-header">
-    <h2>Employees</h2>
+    <h2>@Localizer["Employees"]</h2>
     @if (User.IsInRole("Admin"))
     {
-        <a asp-action="Create" class="btn btn-success">+ Add employee</a>
+        <a asp-action="Create" class="btn btn-success">@Localizer["+ Add employee"]</a>
     }
 </div>
 
@@ -16,7 +16,7 @@
 {
     <div class="empty-state">
         <div class="empty-icon">👥</div>
-        <p class="text-muted">No employees found.</p>
+        <p class="text-muted">@Localizer["No employees found."]</p>
     </div>
 }
 else
@@ -28,7 +28,7 @@ else
                 <div class="card h-100">
                     @if (!string.IsNullOrWhiteSpace(e.PhotoUrl))
                     {
-                        <img src="@e.PhotoUrl" class="card-img-top" alt="Photo of @e.FirstName @e.LastName" style="height: 200px; object-fit: cover;" loading="lazy">
+                        <img src="@e.PhotoUrl" class="card-img-top" alt="@Localizer["Photo of {0} {1}", e.FirstName, e.LastName]" style="height: 200px; object-fit: cover;" loading="lazy">
                     }
                     else
                     {
@@ -36,7 +36,7 @@ else
                             <span class="fs-1 text-muted">@e.FirstName.FirstOrDefault()@e.LastName.FirstOrDefault()</span>
                         </div>
                     }
-                    
+
                     <div class="card-body d-flex flex-column gap-2 text-center">
                         <h5 class="card-title mb-0">
                             <a asp-action="Details" asp-route-id="@e.Id" class="text-decoration-none" style="color:var(--text)">
@@ -44,13 +44,13 @@ else
                             </a>
                         </h5>
                         <p class="text-muted mb-2">@e.Position</p>
-                        
+
                         <div class="mt-auto d-flex justify-content-center gap-2 flex-wrap">
-                            <a asp-action="Details" asp-route-id="@e.Id" class="btn btn-sm btn-outline-secondary">Details</a>
+                            <a asp-action="Details" asp-route-id="@e.Id" class="btn btn-sm btn-outline-secondary">@Localizer["Details"]</a>
                             @if (User.IsInRole("Admin"))
                             {
-                                <a asp-action="Edit" asp-route-id="@e.Id" class="btn btn-sm btn-outline-secondary">Edit</a>
-                                <a asp-action="Delete" asp-route-id="@e.Id" class="btn btn-sm btn-danger">Delete</a>
+                                <a asp-action="Edit" asp-route-id="@e.Id" class="btn btn-sm btn-outline-secondary">@Localizer["Edit"]</a>
+                                <a asp-action="Delete" asp-route-id="@e.Id" class="btn btn-sm btn-danger">@Localizer["Delete"]</a>
                             }
                         </div>
                     </div>

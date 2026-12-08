@@ -17,15 +17,22 @@ builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
 builder.Services.AddDefaultIdentity<ApplicationUser>(options => options.SignIn.RequireConfirmedAccount = false)
     .AddRoles<IdentityRole>()
+    .AddErrorDescriber<CinemaWebsite.Localization.LocalizedIdentityErrors>()
     .AddEntityFrameworkStores<ApplicationDbContext>();
 
 builder.Services.AddScoped<IReservationService, ReservationService>();
 builder.Services.AddScoped<IScreeningService, ScreeningService>();
 
 builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
-builder.Services.AddControllersWithViews()
+builder.Services.AddControllersWithViews(options =>
+    options.ModelMetadataDetailsProviders.Add(new CinemaWebsite.Localization.ValidationMessages()))
     .AddViewLocalization()
-    .AddDataAnnotationsLocalization();
+    .AddDataAnnotationsLocalization(options =>
+    {
+        // Identity's InputModel is nested; its resources belong to the page model.
+        options.DataAnnotationLocalizerProvider = (type, factory) =>
+            factory.Create(type.DeclaringType ?? type);
+    });
 builder.Services.AddRazorPages();
 
 var supportedCultures = new[]
@@ -39,6 +46,12 @@ builder.Services.Configure<RequestLocalizationOptions>(options =>
     options.DefaultRequestCulture = new RequestCulture("en");
     options.SupportedCultures = supportedCultures;
     options.SupportedUICultures = supportedCultures;
+    // A saved selection takes precedence over browser language and query strings.
+    options.RequestCultureProviders = new List<IRequestCultureProvider>
+    {
+        new CookieRequestCultureProvider(),
+        new AcceptLanguageHeaderRequestCultureProvider()
+    };
 });
 
 var app = builder.Build();

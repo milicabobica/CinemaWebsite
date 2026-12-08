@@ -1,14 +1,14 @@
 @model IEnumerable<CinemaWebsite.Models.Service>
 
 @{
-    ViewData["Title"] = "Services";
+    ViewData["Title"] = Localizer["Services"];
 }
 
 <div class="page-header">
-    <h2>Services</h2>
+    <h2>@Localizer["Services"]</h2>
     @if (User.IsInRole("Admin"))
     {
-        <a asp-action="Create" class="btn btn-success">+ Create service</a>
+        <a asp-action="Create" class="btn btn-success">@Localizer["+ Create service"]</a>
     }
 </div>
 
@@ -16,7 +16,7 @@
 {
     <div class="empty-state">
         <div class="empty-icon">🍿</div>
-        <p class="text-muted">No services found.</p>
+        <p class="text-muted">@Localizer["No services found."]</p>
     </div>
 }
 else
@@ -27,17 +27,17 @@ else
             <div class="col-12 col-md-6 col-lg-4">
                 <div class="card h-100">
                     <div class="card-body d-flex flex-column gap-2">
-                        <h5 class="card-title mb-2">@s.Name</h5>
-                        @if (!string.IsNullOrWhiteSpace(s.Description))
+                        <h5 class="card-title mb-2">@s.LocalizedName</h5>
+                        @if (!string.IsNullOrWhiteSpace(s.LocalizedDescription))
                         {
-                            <p class="text-muted small mb-3">@(s.Description.Length > 120 ? s.Description[..120] + "…" : s.Description)</p>
+                            <p class="text-muted small mb-3">@(s.LocalizedDescription.Length > 120 ? s.LocalizedDescription[..120] + "…" : s.LocalizedDescription)</p>
                         }
                         <div class="mt-auto d-flex gap-2 flex-wrap">
-                            <a asp-action="Details" asp-route-id="@s.Id" class="btn btn-sm btn-outline-secondary">Details</a>
+                            <a asp-action="Details" asp-route-id="@s.Id" class="btn btn-sm btn-outline-secondary">@Localizer["Details"]</a>
                             @if (User.IsInRole("Admin"))
                             {
-                                <a asp-action="Edit" asp-route-id="@s.Id" class="btn btn-sm btn-outline-secondary">Edit</a>
-                                <a asp-action="Delete" asp-route-id="@s.Id" class="btn btn-sm btn-danger">Delete</a>
+                                <a asp-action="Edit" asp-route-id="@s.Id" class="btn btn-sm btn-outline-secondary">@Localizer["Edit"]</a>
+                                <a asp-action="Delete" asp-route-id="@s.Id" class="btn btn-sm btn-danger">@Localizer["Delete"]</a>
                             }
                         </div>
                     </div>

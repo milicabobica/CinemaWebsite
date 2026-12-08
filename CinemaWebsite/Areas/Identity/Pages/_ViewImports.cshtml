@@ -3,3 +3,8 @@
 @using CinemaWebsite.Areas.Identity.Pages
 @addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @using CinemaWebsite.Models
+
+@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer Localizer
+
+@inject Microsoft.Extensions.Localization.IStringLocalizer<CinemaWebsite.SharedResource> SharedLocalizer

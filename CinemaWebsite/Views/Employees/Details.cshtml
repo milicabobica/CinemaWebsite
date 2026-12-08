@@ -9,10 +9,10 @@
     <div class="d-flex gap-2">
         @if (User.IsInRole("Admin"))
         {
-            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">Edit</a>
-            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-sm">Delete</a>
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">@Localizer["Edit"]</a>
+            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-sm">@Localizer["Delete"]</a>
         }
-        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back</a>
+        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back"]</a>
     </div>
 </div>
 
@@ -21,7 +21,7 @@
         <div class="card overflow-hidden">
             @if (!string.IsNullOrWhiteSpace(Model.PhotoUrl))
             {
-                <img src="@Model.PhotoUrl" class="img-fluid w-100" alt="Photo of @Model.FirstName @Model.LastName" style="aspect-ratio: 1; object-fit: cover;">
+                <img src="@Model.PhotoUrl" class="img-fluid w-100" alt="@Localizer["Photo of {0} {1}", Model.FirstName, Model.LastName]" style="aspect-ratio: 1; object-fit: cover;">
             }
             else
             {
@@ -31,35 +31,35 @@
             }
         </div>
     </div>
-    
+
     <div class="col-md-8 col-lg-9">
         <div class="card">
             <div class="card-body">
                 <div class="row g-3">
                     <div class="col-12">
-                        <div class="text-muted small">Position</div>
+                        <div class="text-muted small">@Localizer["Position"]</div>
                         <div class="fw-semibold fs-5">@Model.Position</div>
                     </div>
                     <div class="col-sm-6">
-                        <div class="text-muted small">Email</div>
+                        <div class="text-muted small">@Localizer["Email"]</div>
                         @if (!string.IsNullOrWhiteSpace(Model.Email))
                         {
                             <div class="fw-semibold"><a href="mailto:@Model.Email">@Model.Email</a></div>
                         }
                         else
                         {
-                            <div class="text-muted fst-italic">Not provided</div>
+                            <div class="text-muted fst-italic">@Localizer["Not provided"]</div>
                         }
                     </div>
                     <div class="col-sm-6">
-                        <div class="text-muted small">Phone</div>
+                        <div class="text-muted small">@Localizer["Phone"]</div>
                         @if (!string.IsNullOrWhiteSpace(Model.Phone))
                         {
                             <div class="fw-semibold"><a href="tel:@Model.Phone">@Model.Phone</a></div>
                         }
                         else
                         {
-                            <div class="text-muted fst-italic">Not provided</div>
+                            <div class="text-muted fst-italic">@Localizer["Not provided"]</div>
                         }
                     </div>
                 </div>

@@ -5,21 +5,21 @@
 }
 
 @{
-    ViewData["Title"] = "Payment";
+    ViewData["Title"] = Localizer["Payment"];
 }
 
 <section class="payment-page">
     <div class="row g-4 payment-shell">
         <div class="col-lg-7">
             <div class="payment-card">
-                <h1 class="payment-title">Confirm and pay</h1>
-                <p class="payment-subtitle">Complete payment to finalize your reservation.</p>
+                <h1 class="payment-title">@Localizer["Confirm and pay"]</h1>
+                <p class="payment-subtitle">@Localizer["Complete payment to finalize your reservation."]</p>
 
                 @if (Model.ExpiresAtUtc.HasValue)
                 {
                     <div id="holdCountdown" class="payment-countdown" data-expires-at="@(Model.ExpiresAtUtc.Value.ToString("yyyy-MM-ddTHH:mm:ss.fff") + "Z")">
                         <span aria-hidden="true">⏱</span>
-                        <span>Your seats are held for <strong id="holdCountdownValue">10:00</strong></span>
+                        <span>@Localizer["Your seats are held for"] <strong id="holdCountdownValue">10:00</strong></span>
                     </div>
                 }
 
@@ -32,83 +32,83 @@
                     <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
                     <div class="payment-field">
-                        <label asp-for="Email" class="form-label"></label>
+                        <label asp-for="Email" class="form-label">@Localizer["Email"]</label>
                         <input asp-for="Email" class="form-control" readonly="@(!Model.IsEmailRequired)" />
                         @if (!Model.IsEmailRequired)
                         {
-                            <div class="form-text">Using your account email.</div>
+                            <div class="form-text">@Localizer["Using your account email."]</div>
                         }
                         <span asp-validation-for="Email" class="text-danger"></span>
                     </div>
 
                     <div class="payment-field">
-                        <label asp-for="CardholderName" class="form-label"></label>
+                        <label asp-for="CardholderName" class="form-label">@Localizer["Cardholder Name"]</label>
                         <input asp-for="CardholderName" class="form-control" />
                         <span asp-validation-for="CardholderName" class="text-danger"></span>
                     </div>
 
                     <div class="payment-field">
-                        <label asp-for="CardNumber" class="form-label"></label>
+                        <label asp-for="CardNumber" class="form-label">@Localizer["Card Number"]</label>
                         <input asp-for="CardNumber" class="form-control" maxlength="16" />
                         <span asp-validation-for="CardNumber" class="text-danger"></span>
                     </div>
 
                     <div class="row">
                         <div class="col-md-6 payment-field">
-                            <label asp-for="ExpirationDate" class="form-label"></label>
-                            <input asp-for="ExpirationDate" class="form-control" placeholder="MM/YY" />
+                            <label asp-for="ExpirationDate" class="form-label">@Localizer["Expiration Date (MM/YY)"]</label>
+                            <input asp-for="ExpirationDate" class="form-control" placeholder="@Localizer["MM/YY"]" />
                             <span asp-validation-for="ExpirationDate" class="text-danger"></span>
                         </div>
                         <div class="col-md-6 payment-field">
-                            <label asp-for="Cvv" class="form-label"></label>
+                            <label asp-for="Cvv" class="form-label">@Localizer["CVV"]</label>
                             <input asp-for="Cvv" class="form-control" maxlength="4" />
                             <span asp-validation-for="Cvv" class="text-danger"></span>
                         </div>
                     </div>
 
                     <div class="payment-field">
-                        <label asp-for="BillingAddress" class="form-label"></label>
+                        <label asp-for="BillingAddress" class="form-label">@Localizer["Billing Address"]</label>
                         <textarea asp-for="BillingAddress" class="form-control" rows="2"></textarea>
                         <span asp-validation-for="BillingAddress" class="text-danger"></span>
                     </div>
 
-                    <button type="submit" class="btn btn-primary payment-cta">Confirm and pay</button>
+                    <button type="submit" class="btn btn-primary payment-cta">@Localizer["Confirm and pay"]</button>
                 </form>
             </div>
         </div>
         <div class="col-lg-5">
             <aside class="payment-summary">
-                <h2 class="payment-summary-title">Reservation summary</h2>
+                <h2 class="payment-summary-title">@Localizer["Reservation summary"]</h2>
 
                 @* <div class="payment-summary-row"> *@
                 @*     <span>Reservation</span> *@
                 @*     <strong>#@Model.ReservationId</strong> *@
                 @* </div> *@
                 <div class="payment-summary-row">
-                    <span>Movie</span>
+                    <span>@Localizer["Movie"]</span>
                     <strong>@Model.MovieTitle</strong>
                 </div>
                 <div class="payment-summary-row">
-                    <span>Hall</span>
+                    <span>@Localizer["Hall"]</span>
                     <strong>@Model.HallName</strong>
                 </div>
                 <div class="payment-summary-row">
-                    <span>Screening</span>
+                    <span>@Localizer["Screening"]</span>
                     <strong>@Model.ScreeningStartTime.ToString("dd/MM/yyyy HH:mm")</strong>
                 </div>
                 <div class="payment-summary-row">
-                    <span>Seats</span>
-                    <strong>@(Model.Seats.Any() ? string.Join(", ", Model.Seats.Select(s => $"Row {s.Row}, Seat {s.Number}")) : "-")</strong>
+                    <span>@Localizer["Seats"]</span>
+                    <strong>@(Model.Seats.Any() ? string.Join(", ", Model.Seats.Select(s => Localizer["Row {0}, Seat {1}", s.Row, s.Number].Value)) : "-")</strong>
                 </div>
                 <div class="payment-summary-row">
-                    <span>Status</span>
-                    <strong>Pending payment</strong>
+                    <span>@Localizer["Status"]</span>
+                    <strong>@Localizer["Pending payment"]</strong>
                 </div>
 
                 <hr />
 
                 <div class="payment-total">
-                    <span>Total</span>
+                    <span>@Localizer["Total"]</span>
                     <strong>@Model.TotalPrice.ToMoney()</strong>
                 </div>
             </aside>

@@ -6,19 +6,19 @@
 }
 
 @{
-    ViewData["Title"] = "My Reservations";
+    ViewData["Title"] = Localizer["My Reservations"];
 }
 
 <div class="page-header">
-    <h2>My Reservations</h2>
+    <h2>@Localizer["My Reservations"]</h2>
 </div>
 
 @if (!Model.Any())
 {
     <div class="empty-state">
         <div class="empty-icon">🎟️</div>
-        <p class="text-muted">You haven't made any reservations yet.</p>
-        <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Browse movies</a>
+        <p class="text-muted">@Localizer["You haven't made any reservations yet."]</p>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-primary">@Localizer["Browse movies"]</a>
     </div>
 }
 else
@@ -28,12 +28,12 @@ else
             <table class="table table-hover align-middle">
                 <thead>
                 <tr>
-                    <th>Movie</th>
-                    <th>Screening</th>
-                    <th>Seats</th>
-                    <th>Tickets</th>
-                    <th>Total</th>
-                    <th>Status</th>
+                    <th>@Localizer["Movie"]</th>
+                    <th>@Localizer["Screening"]</th>
+                    <th>@Localizer["Seats"]</th>
+                    <th>@Localizer["Tickets"]</th>
+                    <th>@Localizer["Total"]</th>
+                    <th>@Localizer["Status"]</th>
                     <th></th>
                 </tr>
                 </thead>
@@ -43,10 +43,10 @@ else
                     var canCancel = r.Status != ReservationStatus.Cancelled && r.ScreeningStartTime > DateTime.UtcNow;
                     var (statusModifier, statusLabel) = r.Status switch
                     {
-                        ReservationStatus.Confirmed => ("is-confirmed", "Paid"),
-                        ReservationStatus.Cancelled when r.ExpiresAtUtc.HasValue => ("is-expired", "Expired"),
-                        ReservationStatus.Cancelled => ("is-cancelled", "Cancelled"),
-                        _ => ("is-pending", "Awaiting payment")
+                        ReservationStatus.Confirmed => ("is-confirmed", SharedLocalizer["Paid"].Value),
+                        ReservationStatus.Cancelled when r.ExpiresAtUtc.HasValue => ("is-expired", SharedLocalizer["Expired"].Value),
+                        ReservationStatus.Cancelled => ("is-cancelled", SharedLocalizer["Cancelled"].Value),
+                        _ => ("is-pending", SharedLocalizer["Awaiting payment"].Value)
                     };
 
                     <tr>
@@ -70,12 +70,12 @@ else
                         <td><span class="status-chip @statusModifier">@statusLabel</span></td>
                         <td>
                             <div class="reservations-actions">
-                                <a asp-action="Details" asp-route-id="@r.Id" class="btn btn-outline-secondary">Details</a>
+                                <a asp-action="Details" asp-route-id="@r.Id" class="btn btn-outline-secondary">@Localizer["Details"]</a>
                                 @if (canCancel)
                                 {
                                     <form asp-action="Cancel" asp-route-id="@r.Id" method="post">
                                         @Html.AntiForgeryToken()
-                                        <button type="submit" class="btn btn-danger">Cancel</button>
+                                        <button type="submit" class="btn btn-danger">@Localizer["Cancel"]</button>
                                     </form>
                                 }
                             </div>

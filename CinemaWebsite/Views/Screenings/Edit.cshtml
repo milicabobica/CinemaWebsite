@@ -1,34 +1,34 @@
 @model CinemaWebsite.Models.Screening
-<h3>Edit Screening</h3>
+<h3>@Localizer["Edit Screening"]</h3>
 <form asp-action="Edit" asp-route-id="@Model.Id" method="post">
     <input type="hidden" asp-for="Id" />
     <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
-    <label asp-for="MovieId" class="form-label"></label>
+    <label asp-for="MovieId" class="form-label">@Localizer["MovieId"]</label>
     <select asp-for="MovieId" asp-items="ViewBag.Movies" class="form-select mb-2"></select>
     <span asp-validation-for="MovieId" class="text-danger"></span>
 
-    <label asp-for="CinemaHallId" class="form-label"></label>
+    <label asp-for="CinemaHallId" class="form-label">@Localizer["CinemaHallId"]</label>
     <select asp-for="CinemaHallId" asp-items="ViewBag.Halls" class="form-select mb-2"></select>
     <span asp-validation-for="CinemaHallId" class="text-danger"></span>
 
-    <label asp-for="StartTime" class="form-label">Start Time (Skopje time)</label>
+    <label asp-for="StartTime" class="form-label">@Localizer["Start Time (Skopje time)"]</label>
     <input asp-for="StartTime" type="datetime-local" class="form-control mb-2" />
     <span asp-validation-for="StartTime" class="text-danger"></span>
 
-    <div class="form-text mb-2">End time is calculated automatically from start time + movie duration.</div>
+    <div class="form-text mb-2">@Localizer["End time is calculated automatically from start time + movie duration."]</div>
 
-    <label asp-for="Price" class="form-label"></label>
+    <label asp-for="Price" class="form-label">@Localizer["Price"]</label>
     <input asp-for="Price" class="form-control mb-2" />
     <span asp-validation-for="Price" class="text-danger"></span>
 
-    <label asp-for="Language" class="form-label"></label>
+    <label asp-for="Language" class="form-label">@Localizer["Language"]</label>
     <input asp-for="Language" class="form-control mb-2" />
     <span asp-validation-for="Language" class="text-danger"></span>
 
-    <label asp-for="SubtitleLanguage" class="form-label"></label>
+    <label asp-for="SubtitleLanguage" class="form-label">@Localizer["SubtitleLanguage"]</label>
     <input asp-for="SubtitleLanguage" class="form-control mb-2" />
     <span asp-validation-for="SubtitleLanguage" class="text-danger"></span>
 
-    <button class="btn btn-primary" type="submit">Save</button>
+    <button class="btn btn-primary" type="submit">@Localizer["Save"]</button>
 </form>

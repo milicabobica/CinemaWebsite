@@ -68,4 +68,7 @@ Views/News/Create.cshtml: button text</comment>
     <comment>Translate into Macedonian: Cancel
 Views/News/Create.cshtml: a text</comment>
   </data>
+  <data name="Title (Macedonian)" xml:space="preserve"><value>Наслов (македонски)</value></data>
+  <data name="Summary (Macedonian)" xml:space="preserve"><value>Краток опис (македонски)</value></data>
+  <data name="Content (Macedonian)" xml:space="preserve"><value>Содржина (македонски)</value></data>
 </root>

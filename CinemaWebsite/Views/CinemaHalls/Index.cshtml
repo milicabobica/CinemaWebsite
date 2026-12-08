@@ -1,14 +1,14 @@
 @model IEnumerable<CinemaWebsite.Models.CinemaHall>
 
 @{
-    ViewData["Title"] = "Cinema Halls";
+    ViewData["Title"] = Localizer["Cinema Halls"];
 }
 
 <div class="page-header">
-    <h2>Cinema Halls</h2>
+    <h2>@Localizer["Cinema Halls"]</h2>
     @if (User.IsInRole("Admin"))
     {
-        <a asp-action="Create" class="btn btn-success">+ Create hall</a>
+        <a asp-action="Create" class="btn btn-success">@Localizer["+ Create hall"]</a>
     }
 </div>
 
@@ -16,7 +16,7 @@
 {
     <div class="empty-state">
         <div class="empty-icon">🏛️</div>
-        <p class="text-muted">No cinema halls found.</p>
+        <p class="text-muted">@Localizer["No cinema halls found."]</p>
     </div>
 }
 else
@@ -25,11 +25,11 @@ else
         <table class="table table-hover align-middle">
             <thead>
             <tr>
-                <th>Name</th>
-                <th>Number</th>
-                <th>Capacity</th>
-                <th>Type</th>
-                <th>Available</th>
+                <th>@Localizer["Name"]</th>
+                <th>@Localizer["Number"]</th>
+                <th>@Localizer["Capacity"]</th>
+                <th>@Localizer["Type"]</th>
+                <th>@Localizer["Available"]</th>
                 <th></th>
             </tr>
             </thead>
@@ -39,24 +39,24 @@ else
                 <tr>
                     <td class="fw-semibold">@h.Name</td>
                     <td>@h.Number</td>
-                    <td>@h.Capacity seats</td>
-                    <td><span class="badge bg-secondary">@h.HallType</span></td>
+                    <td>@Localizer["{0} seats", h.Capacity]</td>
+                    <td><span class="badge bg-secondary">@SharedLocalizer[h.HallType.ToString()]</span></td>
                     <td>
                         @if (h.IsAvailable)
                         {
-                            <span class="text-success fw-semibold">Yes</span>
+                            <span class="text-success fw-semibold">@Localizer["Yes"]</span>
                         }
                         else
                         {
-                            <span class="text-muted">No</span>
+                            <span class="text-muted">@Localizer["No"]</span>
                         }
                     </td>
                     <td class="text-end">
-                        <a asp-action="Details" asp-route-id="@h.Id" class="btn btn-sm btn-outline-secondary">Details</a>
+                        <a asp-action="Details" asp-route-id="@h.Id" class="btn btn-sm btn-outline-secondary">@Localizer["Details"]</a>
                         @if (User.IsInRole("Admin"))
                         {
-                            <a asp-action="Edit" asp-route-id="@h.Id" class="btn btn-sm btn-outline-secondary ms-1">Edit</a>
-                            <a asp-action="Delete" asp-route-id="@h.Id" class="btn btn-sm btn-danger ms-1">Delete</a>
+                            <a asp-action="Edit" asp-route-id="@h.Id" class="btn btn-sm btn-outline-secondary ms-1">@Localizer["Edit"]</a>
+                            <a asp-action="Delete" asp-route-id="@h.Id" class="btn btn-sm btn-danger ms-1">@Localizer["Delete"]</a>
                         }
                     </td>
                 </tr>

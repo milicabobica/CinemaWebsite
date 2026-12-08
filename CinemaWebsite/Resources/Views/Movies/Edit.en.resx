@@ -93,4 +93,5 @@
     <value>Cancel</value>
     <comment>Views/Movies/Edit.cshtml: a text</comment>
   </data>
+  <data name="Description (Macedonian)" xml:space="preserve"><value>Description (Macedonian)</value></data>
 </root>

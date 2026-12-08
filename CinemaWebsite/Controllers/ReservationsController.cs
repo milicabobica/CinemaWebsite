@@ -1,3 +1,4 @@
+using Microsoft.Extensions.Localization;
 using CinemaWebsite.Data;
 using CinemaWebsite.Models;
 using CinemaWebsite.Services;
@@ -16,7 +17,7 @@ public class ReservationsController(
     ApplicationDbContext context,
     IReservationService reservationService,
     UserManager<ApplicationUser> userManager,
-    IDataProtectionProvider dataProtectionProvider) : Controller
+    IDataProtectionProvider dataProtectionProvider, IStringLocalizer<SharedResource> messages) : Controller
 {
     private readonly ReservationGuestTokens reservationTokens = new(dataProtectionProvider);
     public async Task<IActionResult> MyReservations()
@@ -70,7 +71,7 @@ public class ReservationsController(
         if (screening is null) return NotFound();
         if (screening.StartTime <= CinemaTime.Now)
         {
-            TempData["ScreeningStartedMessage"] = "This screening has already started";
+            TempData["ScreeningStartedMessage"] = messages["This screening has already started"].Value;
             return RedirectToAction("Details", "Movies", new { id = screening.MovieId });
         }
 
@@ -94,19 +95,19 @@ public class ReservationsController(
         if (screening is null) return NotFound();
         if (screening.StartTime <= CinemaTime.Now)
         {
-            TempData["ScreeningStartedMessage"] = "This screening has already started";
+            TempData["ScreeningStartedMessage"] = messages["This screening has already started"].Value;
             return RedirectToAction("Details", "Movies", new { id = screening.MovieId });
         }
 
         if (selectedSeatIds is null || selectedSeatIds.Length == 0)
         {
-            ModelState.AddModelError(string.Empty, "Please select at least one seat.");
+            ModelState.AddModelError(string.Empty, messages["Please select at least one seat."].Value);
         }
 
         var distinctSeatIds = selectedSeatIds?.Distinct().ToArray() ?? [];
         if (selectedSeatIds is not null && distinctSeatIds.Length != selectedSeatIds.Length)
         {
-            ModelState.AddModelError(string.Empty, "Duplicate seat selection detected. Please select seats again.");
+            ModelState.AddModelError(string.Empty, messages["Duplicate seat selection detected. Please select seats again."].Value);
         }
 
         if (distinctSeatIds.Length > 0)
@@ -127,7 +128,7 @@ public class ReservationsController(
                     $"{x.Key}: {e.ErrorMessage} {e.Exception?.Message}"
                 ))
                 .ToList();
-            
+
             screening = await context.Screenings
                 .Include(s => s.Movie)
                 .Include(s => s.CinemaHall)
@@ -142,8 +143,8 @@ public class ReservationsController(
         }
 
         var result = await reservationService.CreateReservationAsync(userId, model.ScreeningId, distinctSeatIds);
-        
-        
+
+
 
         if (!result.Success)
         {
@@ -157,7 +158,7 @@ public class ReservationsController(
             var seatMap = await reservationService.GetSeatMapAsync(model.ScreeningId);
             ViewBag.Screening = screening;
             ViewBag.SeatMap = seatMap;
-            ModelState.AddModelError(string.Empty, result.Error);
+            ModelState.AddModelError(string.Empty, messages[result.Error]);
             return View(model);
         }
 
@@ -171,7 +172,7 @@ public class ReservationsController(
         return RedirectToAction(nameof(Payment), new { id = reservationId });
     }
 
-    
+
     [AllowAnonymous]
     public async Task<IActionResult> Payment(int id, string? token)
     {
@@ -241,7 +242,7 @@ public class ReservationsController(
 
         if (reservation.Status != ReservationStatus.Pending)
         {
-            TempData["ReservationExpiredMessage"] = "Your seats were released because payment wasn't completed in time. Please select seats again.";
+            TempData["ReservationExpiredMessage"] = messages["Your seats were released because payment wasn't completed in time. Please select seats again."].Value;
             return RedirectToAction(nameof(Create), new { screeningId = reservation.ScreeningId });
         }
 
@@ -279,14 +280,14 @@ public class ReservationsController(
 
         if (model.IsEmailRequired && string.IsNullOrWhiteSpace(model.Email))
         {
-            ModelState.AddModelError(nameof(PaymentViewModel.Email), "Email is required.");
+            ModelState.AddModelError(nameof(PaymentViewModel.Email), messages["Email is required."].Value);
         }
-        
+
         if (!IsExpirationValid(model.ExpirationDate))
         {
-            ModelState.AddModelError(nameof(model.ExpirationDate), "Card expiration date is invalid or already expired.");
+            ModelState.AddModelError(nameof(model.ExpirationDate), messages["Card expiration date is invalid or already expired."].Value);
         }
-        
+
 
         if (!ModelState.IsValid)
         {
@@ -297,7 +298,7 @@ public class ReservationsController(
         reservation.ReservationEmail = model.Email;
         await context.SaveChangesAsync();
 
-        TempData["PaymentSuccessMessage"] = $"Payment successful. Your ticket will arrive on mail: {model.Email}.";
+        TempData["PaymentSuccessMessage"] = messages["Payment successful. Your ticket will arrive on mail: {0}.", model.Email].Value;
         if (string.IsNullOrWhiteSpace(userId))
         {
             var guestToken = string.IsNullOrWhiteSpace(model.AccessToken)
@@ -339,7 +340,7 @@ public class ReservationsController(
 
         return input;
     }
-    
+
     private static bool IsExpirationValid(string expiration)
     {
         if (string.IsNullOrWhiteSpace(expiration)) return false;
@@ -420,7 +421,7 @@ public class ReservationsController(
         {
             if (result.Error == "Forbidden") return Forbid();
 
-            TempData["ReservationNoticeMessage"] = result.Error;
+            TempData["ReservationNoticeMessage"] = messages[result.Error].Value;
             return RedirectToAction(nameof(Details), new { id, token });
         }
 

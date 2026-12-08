@@ -5,34 +5,34 @@
 }
 
 @{
-    ViewData["Title"] = "Reservation Details";
+    ViewData["Title"] = Localizer["Reservation Details"];
 
     var (statusIcon, statusHeading, statusSubtext, statusModifier, statusLabel) = Model.Status switch
     {
         ReservationStatus.Confirmed => (
             "✓",
-            "Reservation confirmed!",
-            "Your booking details are ready.",
+            Localizer["Reservation confirmed!"].Value,
+            Localizer["Your booking details are ready."].Value,
             "is-confirmed",
-            "Paid"),
+            Localizer["Paid"].Value),
         ReservationStatus.Cancelled when Model.ExpiresAtUtc.HasValue => (
             "⏱",
-            "This reservation expired",
-            "The payment window closed and the seats have been released.",
+            Localizer["This reservation expired"].Value,
+            Localizer["The payment window closed and the seats have been released."].Value,
             "is-expired",
-            "Expired"),
+            Localizer["Expired"].Value),
         ReservationStatus.Cancelled => (
             "✕",
-            "Reservation cancelled",
-            "This booking is no longer valid and the seats have been released.",
+            Localizer["Reservation cancelled"].Value,
+            Localizer["This booking is no longer valid and the seats have been released."].Value,
             "is-cancelled",
-            "Cancelled"),
+            Localizer["Cancelled"].Value),
         _ => (
             "→",
-            "Complete your payment",
-            "Your seats are being held — finish payment before the hold expires.",
+            Localizer["Complete your payment"].Value,
+            Localizer["Your seats are being held — finish payment before the hold expires."].Value,
             "is-pending",
-            "Awaiting payment")
+            Localizer["Awaiting payment"].Value)
     };
 
     var canCancel = Model.Status != ReservationStatus.Cancelled && Model.ScreeningStartTime > DateTime.UtcNow;
@@ -60,45 +60,45 @@
 
         <div class="confirmation-details">
             <div class="confirmation-row">
-                <span>Movie</span>
+                <span>@Localizer["Movie"]</span>
                 <strong>@Model.MovieTitle</strong>
             </div>
             <div class="confirmation-row">
-                <span>Hall</span>
+                <span>@Localizer["Hall"]</span>
                 <strong>@Model.HallName</strong>
             </div>
             <div class="confirmation-row">
-                <span>Screening</span>
+                <span>@Localizer["Screening"]</span>
                 <strong>@Model.ScreeningStartTime.ToString("dd/MM/yyyy HH:mm")</strong>
             </div>
             <div class="confirmation-row">
-                <span>Seats</span>
-                <strong>@(Model.Seats.Any() ? string.Join(", ", Model.Seats.Select(s => $"Row {s.Row}, Seat {s.Number}")) : "No seats assigned")</strong>
+                <span>@Localizer["Seats"]</span>
+                <strong>@(Model.Seats.Any() ? string.Join(", ", Model.Seats.Select(s => Localizer["Row {0}, Seat {1}", s.Row, s.Number].Value)) : Localizer["No seats assigned"].Value)</strong>
             </div>
             <div class="confirmation-row">
-                <span>Tickets</span>
+                <span>@Localizer["Tickets"]</span>
                 <strong>@Model.NumberOfTickets</strong>
             </div>
             <div class="confirmation-row">
-                <span>Status</span>
+                <span>@Localizer["Status"]</span>
                 <strong>@statusLabel</strong>
             </div>
 
             <hr />
 
             <div class="confirmation-total">
-                <span>Total</span>
+                <span>@Localizer["Total"]</span>
                 <strong>@Model.TotalPrice.ToMoney()</strong>
             </div>
         </div>
 
         <div class="confirmation-actions">
-            <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Back</a>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-primary">@Localizer["Back"]</a>
             @if (canCancel)
             {
                 <form asp-action="Cancel" asp-route-id="@Model.Id" asp-route-token="@(ViewBag.GuestToken as string)" method="post" class="d-inline">
                     @Html.AntiForgeryToken()
-                    <button type="submit" class="btn btn-danger">Cancel Reservation</button>
+                    <button type="submit" class="btn btn-danger">@Localizer["Cancel Reservation"]</button>
                 </form>
             }
         </div>

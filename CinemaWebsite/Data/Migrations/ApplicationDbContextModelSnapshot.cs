@@ -233,6 +233,9 @@ namespace CinemaWebsite.Data.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("DescriptionMk")
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Director")
                         .IsRequired()
                         .HasMaxLength(100)
@@ -302,6 +305,9 @@ namespace CinemaWebsite.Data.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("ContentMk")
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("ImageUrl")
                         .HasColumnType("TEXT");
 
@@ -316,8 +322,16 @@ namespace CinemaWebsite.Data.Migrations
                         .HasMaxLength(500)
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("SummaryMk")
+                        .HasMaxLength(500)
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Title")
                         .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("TitleMk")
                         .HasMaxLength(200)
                         .HasColumnType("TEXT");
 
@@ -464,8 +478,15 @@ namespace CinemaWebsite.Data.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("DescriptionMk")
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Name")
                         .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("NameMk")
                         .HasMaxLength(100)
                         .HasColumnType("TEXT");
 

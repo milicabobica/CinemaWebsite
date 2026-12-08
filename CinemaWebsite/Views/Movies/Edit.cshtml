@@ -1,15 +1,15 @@
 @model CinemaWebsite.Models.Movie
 
 @{
-    ViewData["Title"] = "Edit Movie";
+    ViewData["Title"] = Localizer["Edit Movie"];
     var genreList = ViewBag.Genres as IEnumerable<CinemaWebsite.Models.Genre>
                     ?? Array.Empty<CinemaWebsite.Models.Genre>();
     var selectedGenreIds = (int[])ViewBag.SelectedGenreIds;
 }
 
 <div class="page-header">
-    <h2>Edit Movie</h2>
-    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back</a>
+    <h2>@Localizer["Edit Movie"]</h2>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back"]</a>
 </div>
 
 <div class="form-page-card">
@@ -20,40 +20,45 @@
                 <div asp-validation-summary="ModelOnly" class="alert alert-danger d-none"></div>
 
                 <div class="mb-3">
-                    <label asp-for="Title" class="form-label"></label>
+                    <label asp-for="Title" class="form-label">@Localizer["Title"]</label>
                     <input asp-for="Title" class="form-control"/>
                     <span asp-validation-for="Title" class="text-danger small"></span>
                 </div>
 
                 <div class="mb-3">
-                    <label asp-for="Description" class="form-label"></label>
+                    <label asp-for="Description" class="form-label">@Localizer["Description"]</label>
                     <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="DescriptionMk" class="form-label">@Localizer["Description (Macedonian)"]</label>
+                    <textarea asp-for="DescriptionMk" class="form-control" rows="3" lang="mk"></textarea>
+                    <span asp-validation-for="DescriptionMk" class="text-danger small"></span>
                 </div>
 
                 <div class="row g-3 mb-3">
                     <div class="col-sm-6">
-                        <label asp-for="Director" class="form-label"></label>
+                        <label asp-for="Director" class="form-label">@Localizer["Director"]</label>
                         <input asp-for="Director" class="form-control"/>
                     </div>
                     <div class="col-sm-6">
-                        <label asp-for="Cast" class="form-label"></label>
+                        <label asp-for="Cast" class="form-label">@Localizer["Cast"]</label>
                         <input asp-for="Cast" class="form-control"/>
                     </div>
                 </div>
 
                 <div class="row g-3 mb-3">
                     <div class="col-sm-6">
-                        <label asp-for="Duration" class="form-label"></label>
-                        <input asp-for="Duration" class="form-control" placeholder="minutes"/>
+                        <label asp-for="Duration" class="form-label">@Localizer["Duration"]</label>
+                        <input asp-for="Duration" class="form-control" placeholder="@Localizer["minutes"]"/>
                     </div>
                     <div class="col-sm-6">
-                        <label asp-for="ReleaseDate" class="form-label"></label>
+                        <label asp-for="ReleaseDate" class="form-label">@Localizer["ReleaseDate"]</label>
                         <input asp-for="ReleaseDate" type="datetime-local" class="form-control"/>
                     </div>
                 </div>
 
                 <div class="mb-3">
-                    <label class="form-label">Genres</label>
+                    <label class="form-label">@Localizer["Genres"]</label>
                     <div class="d-flex flex-wrap gap-3">
                         @foreach (var genre in genreList)
                         {
@@ -70,39 +75,39 @@
 
                 <div class="row g-3 mb-3">
                     <div class="col-sm-6">
-                        <label asp-for="Language" class="form-label"></label>
+                        <label asp-for="Language" class="form-label">@Localizer["Language"]</label>
                         <input asp-for="Language" class="form-control"/>
                     </div>
                     <div class="col-sm-6">
-                        <label asp-for="SubtitleLanguage" class="form-label"></label>
+                        <label asp-for="SubtitleLanguage" class="form-label">@Localizer["SubtitleLanguage"]</label>
                         <input asp-for="SubtitleLanguage" class="form-control"/>
                     </div>
                 </div>
 
                 <div class="row g-3 mb-3">
                     <div class="col-sm-6">
-                        <label asp-for="AgeRating" class="form-label"></label>
+                        <label asp-for="AgeRating" class="form-label">@Localizer["AgeRating"]</label>
                         <input asp-for="AgeRating" class="form-control"/>
                     </div>
                     <div class="col-sm-6">
-                        <label asp-for="Rating" class="form-label"></label>
+                        <label asp-for="Rating" class="form-label">@Localizer["Rating"]</label>
                         <input asp-for="Rating" class="form-control" step="0.1"/>
                     </div>
                 </div>
 
                 <div class="mb-3">
-                    <label asp-for="PosterUrl" class="form-label"></label>
-                    <input asp-for="PosterUrl" class="form-control" placeholder="https://…"/>
+                    <label asp-for="PosterUrl" class="form-label">@Localizer["PosterUrl"]</label>
+                    <input asp-for="PosterUrl" class="form-control" placeholder="@Localizer["https://…"]"/>
                 </div>
 
                 <div class="mb-4">
-                    <label asp-for="TrailerUrl" class="form-label"></label>
-                    <input asp-for="TrailerUrl" class="form-control" placeholder="YouTube URL"/>
+                    <label asp-for="TrailerUrl" class="form-label">@Localizer["TrailerUrl"]</label>
+                    <input asp-for="TrailerUrl" class="form-control" placeholder="@Localizer["YouTube URL"]"/>
                 </div>
 
                 <div class="d-flex gap-2">
-                    <button class="btn btn-primary" type="submit">Save</button>
-                    <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                    <button class="btn btn-primary" type="submit">@Localizer["Save"]</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Cancel"]</a>
                 </div>
             </form>
         </div>

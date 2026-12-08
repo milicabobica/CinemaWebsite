@@ -14,12 +14,12 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
   </resheader>
   <data name="Account" xml:space="preserve">
-    <value />
+    <value>Корисничка сметка</value>
     <comment>Translate into Macedonian: Account
 Areas/Identity/Pages/_AuthLayout.cshtml: section aria-label</comment>
   </data>
   <data name="Your cinema account" xml:space="preserve">
-    <value />
+    <value>Вашата кино сметка</value>
     <comment>Translate into Macedonian: Your cinema account
 Areas/Identity/Pages/_AuthLayout.cshtml: span text</comment>
   </data>

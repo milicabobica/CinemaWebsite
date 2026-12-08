@@ -1,18 +1,18 @@
 @model CinemaWebsite.Models.News
 
 @{
-    ViewData["Title"] = Model.Title;
+    ViewData["Title"] = Model.LocalizedTitle;
 }
 
 <div class="page-header">
-    <h1 class="h2">@Model.Title</h1>
+    <h1 class="h2">@Model.LocalizedTitle</h1>
     <div class="d-flex gap-2">
         @if (User.IsInRole("Admin"))
         {
-            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">Edit</a>
-            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-sm">Delete</a>
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">@Localizer["Edit"]</a>
+            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-sm">@Localizer["Delete"]</a>
         }
-        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back</a>
+        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back"]</a>
     </div>
 </div>
 
@@ -24,18 +24,18 @@
                     <small class="text-muted">@Model.PublishedDate.ToString("dd MMM yyyy")</small>
                     @if (!string.IsNullOrWhiteSpace(Model.Author))
                     {
-                        <small class="text-muted">by @Model.Author</small>
+                        <small class="text-muted">@Localizer["by {0}", Model.Author]</small>
                     }
                     @if (!Model.IsPublished)
                     {
-                        <span class="badge" style="background:rgba(200,150,0,.2);color:#c8a000;border:1px solid rgba(200,150,0,.3)">Draft</span>
+                        <span class="badge" style="background:rgba(200,150,0,.2);color:#c8a000;border:1px solid rgba(200,150,0,.3)">@Localizer["Draft"]</span>
                     }
                 </div>
-                @if (!string.IsNullOrWhiteSpace(Model.Summary))
+                @if (!string.IsNullOrWhiteSpace(Model.LocalizedSummary))
                 {
-                    <p class="lead text-muted mb-3">@Model.Summary</p>
+                    <p class="lead text-muted mb-3">@Model.LocalizedSummary</p>
                 }
-                <div style="line-height:1.75">@Model.Content</div>
+                <div style="line-height:1.75">@Model.LocalizedContent</div>
             </div>
         </div>
     </div>

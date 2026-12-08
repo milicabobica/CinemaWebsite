@@ -14,47 +14,47 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
   </resheader>
   <data name="Register" xml:space="preserve">
-    <value />
+    <value>Регистрирај се</value>
     <comment>Translate into Macedonian: Register
 Areas/Identity/Pages/Account/Register.cshtml: page title</comment>
   </data>
   <data name="Create a new account." xml:space="preserve">
-    <value />
+    <value>Создајте нова корисничка сметка.</value>
     <comment>Translate into Macedonian: Create a new account.
 Areas/Identity/Pages/Account/Register.cshtml: h2 text</comment>
   </data>
   <data name="Email" xml:space="preserve">
-    <value />
+    <value>Емаил</value>
     <comment>Translate into Macedonian: Email
 Areas/Identity/Pages/Account/Register.cshtml: label for Input.Email</comment>
   </data>
   <data name="password" xml:space="preserve">
-    <value />
+    <value>лозинка</value>
     <comment>Translate into Macedonian: password
 Areas/Identity/Pages/Account/Register.cshtml: input placeholder</comment>
   </data>
   <data name="Password (variant)" xml:space="preserve">
-    <value />
+    <value>Лозинка</value>
     <comment>Translate into Macedonian: Password
 Areas/Identity/Pages/Account/Register.cshtml: label for Input.Password</comment>
   </data>
   <data name="Confirm password" xml:space="preserve">
-    <value />
+    <value>Потврди лозинка</value>
     <comment>Translate into Macedonian: Confirm password
 Areas/Identity/Pages/Account/Register.cshtml: label for Input.ConfirmPassword</comment>
   </data>
   <data name="Confirm Password (variant)" xml:space="preserve">
-    <value />
+    <value>Потврди лозинка</value>
     <comment>Translate into Macedonian: Confirm Password
 Areas/Identity/Pages/Account/Register.cshtml: label text</comment>
   </data>
   <data name="Sign In" xml:space="preserve">
-    <value />
+    <value>Најави се</value>
     <comment>Translate into Macedonian: Sign In
 Areas/Identity/Pages/Account/Register.cshtml: button text</comment>
   </data>
   <data name="Already have an account? Log in" xml:space="preserve">
-    <value />
+    <value>Веќе имате сметка? Најавете се</value>
     <comment>Translate into Macedonian: Already have an account? Log in
 Areas/Identity/Pages/Account/Register.cshtml: a text</comment>
   </data>

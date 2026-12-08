@@ -14,42 +14,42 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
   </resheader>
   <data name="Register confirmation" xml:space="preserve">
-    <value />
+    <value>Потврда за регистрација</value>
     <comment>Translate into Macedonian: Register confirmation
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: page title</comment>
   </data>
   <data name="Confirm your account" xml:space="preserve">
-    <value />
+    <value>Потврдете ја вашата сметка</value>
     <comment>Translate into Macedonian: Confirm your account
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: h1 text</comment>
   </data>
   <data name="This app does not currently have a real email sender registered, see" xml:space="preserve">
-    <value />
+    <value>Оваа апликација моментално нема поставено вистински сервис за испраќање емаил, видете ја</value>
     <comment>Translate into Macedonian: This app does not currently have a real email sender registered, see
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: p text</comment>
   </data>
   <data name="these docs" xml:space="preserve">
-    <value />
+    <value>оваа документација</value>
     <comment>Translate into Macedonian: these docs
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: a text</comment>
   </data>
   <data name="for how to configure a real email sender. Normally this would be emailed:" xml:space="preserve">
-    <value />
+    <value>за да поставите вистински сервис за испраќање емаил. Вообичаено ова би било испратено по емаил:</value>
     <comment>Translate into Macedonian: for how to configure a real email sender. Normally this would be emailed:
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: p text</comment>
   </data>
   <data name="Click here to confirm your account" xml:space="preserve">
-    <value />
+    <value>Кликнете тука за да ја потврдите вашата сметка</value>
     <comment>Translate into Macedonian: Click here to confirm your account
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: a text</comment>
   </data>
   <data name="Please check your email to confirm your account." xml:space="preserve">
-    <value />
+    <value>Проверете ја вашата емаил пошта за да ја потврдите сметката.</value>
     <comment>Translate into Macedonian: Please check your email to confirm your account.
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: p text</comment>
   </data>
   <data name="Back to login" xml:space="preserve">
-    <value />
+    <value>Назад кон најава</value>
     <comment>Translate into Macedonian: Back to login
 Areas/Identity/Pages/Account/RegisterConfirmation.cshtml: a text</comment>
   </data>

@@ -113,4 +113,5 @@ Views/Movies/Edit.cshtml: button text</comment>
     <comment>Translate into Macedonian: Cancel
 Views/Movies/Edit.cshtml: a text</comment>
   </data>
+  <data name="Description (Macedonian)" xml:space="preserve"><value>Опис (македонски)</value></data>
 </root>

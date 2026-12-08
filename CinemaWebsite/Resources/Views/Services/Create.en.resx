@@ -37,4 +37,6 @@
     <value>Cancel</value>
     <comment>Views/Services/Create.cshtml: a text</comment>
   </data>
+  <data name="Name (Macedonian)" xml:space="preserve"><value>Name (Macedonian)</value></data>
+  <data name="Description (Macedonian)" xml:space="preserve"><value>Description (Macedonian)</value></data>
 </root>

@@ -1,3 +1,4 @@
+using Microsoft.Extensions.Localization;
 using CinemaWebsite.Data;
 using CinemaWebsite.Models;
 using Microsoft.AspNetCore.Authorization;
@@ -7,7 +8,7 @@ using Microsoft.EntityFrameworkCore;
 namespace CinemaWebsite.Controllers;
 
 [Authorize(Roles = "Admin")]
-public class CinemaHallsController(ApplicationDbContext context) : Controller
+public class CinemaHallsController(ApplicationDbContext context, IStringLocalizer<SharedResource> messages) : Controller
 {
     [AllowAnonymous]
     public async Task<IActionResult> Index() => View(await context.CinemaHalls.AsNoTracking().OrderBy(h => h.Number).ToListAsync());
@@ -71,7 +72,7 @@ public class CinemaHallsController(ApplicationDbContext context) : Controller
         if (item is null) return NotFound();
         if (item.Screenings.Any())
         {
-            ModelState.AddModelError(string.Empty, "Cannot delete hall with existing screenings.");
+            ModelState.AddModelError(string.Empty, messages["Cannot delete hall with existing screenings."].Value);
             return View("Delete", item);
         }
 

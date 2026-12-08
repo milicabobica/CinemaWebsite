@@ -1,39 +1,39 @@
 @model CinemaWebsite.ViewModels.AdminDashboardViewModel
 
 @{
-    ViewData["Title"] = "Admin Dashboard";
+    ViewData["Title"] = Localizer["Admin Dashboard"];
 }
 
 <div class="page-header">
-    <h2>Admin Dashboard</h2>
+    <h2>@Localizer["Admin Dashboard"]</h2>
 </div>
 
 <div class="row g-3 mb-4">
     <div class="col-12">
-        <h5 class="text-muted mb-3 mt-2">Movies & Screenings</h5>
+        <h5 class="text-muted mb-3 mt-2">@Localizer["Movies & Screenings"]</h5>
     </div>
-    
+
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Total Movies</span>
+            <span class="stat-label">@Localizer["Total Movies"]</span>
             <span class="stat-value text-primary">@Model.TotalMovies</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Now Showing</span>
+            <span class="stat-label">@Localizer["Now Showing"]</span>
             <span class="stat-value text-success">@Model.NowShowingMovies</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Coming Soon</span>
+            <span class="stat-label">@Localizer["Coming Soon"]</span>
             <span class="stat-value" style="color: #c8a000;">@Model.ComingSoonMovies</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Screenings</span>
+            <span class="stat-label">@Localizer["Screenings"]</span>
             <span class="stat-value">@Model.TotalScreenings</span>
         </div>
     </div>
@@ -41,24 +41,24 @@
 
 <div class="row g-3 mb-4">
     <div class="col-12">
-        <h5 class="text-muted mb-3 mt-2">Reservations</h5>
+        <h5 class="text-muted mb-3 mt-2">@Localizer["Reservations"]</h5>
     </div>
-    
+
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Total</span>
+            <span class="stat-label">@Localizer["Total"]</span>
             <span class="stat-value text-primary">@Model.TotalReservations</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Confirmed</span>
+            <span class="stat-label">@Localizer["Confirmed"]</span>
             <span class="stat-value text-success">@Model.ConfirmedReservations</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Cancelled</span>
+            <span class="stat-label">@Localizer["Cancelled"]</span>
             <span class="stat-value text-danger">@Model.CancelledReservations</span>
         </div>
     </div>
@@ -66,30 +66,30 @@
 
 <div class="row g-3 mb-4">
     <div class="col-12">
-        <h5 class="text-muted mb-3 mt-2">System & Content</h5>
+        <h5 class="text-muted mb-3 mt-2">@Localizer["System & Content"]</h5>
     </div>
-    
+
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Cinema Halls</span>
+            <span class="stat-label">@Localizer["Cinema Halls"]</span>
             <span class="stat-value">@Model.TotalHalls</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Genres</span>
+            <span class="stat-label">@Localizer["Genres"]</span>
             <span class="stat-value">@Model.TotalGenres</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Published News</span>
+            <span class="stat-label">@Localizer["Published News"]</span>
             <span class="stat-value">@Model.PublishedNews</span>
         </div>
     </div>
     <div class="col-6 col-md-4 col-lg-3">
         <div class="stat-card">
-            <span class="stat-label">Unread Messages</span>
+            <span class="stat-label">@Localizer["Unread Messages"]</span>
             <span class="stat-value @(Model.UnreadContactMessages > 0 ? "text-danger" : "text-success")">
                 @Model.UnreadContactMessages
             </span>

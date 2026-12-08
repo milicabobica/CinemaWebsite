@@ -1,12 +1,12 @@
 @model CinemaWebsite.Models.News
 
 @{
-    ViewData["Title"] = "Edit Article";
+    ViewData["Title"] = Localizer["Edit Article"];
 }
 
 <div class="page-header">
-    <h2>Edit Article</h2>
-    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back</a>
+    <h2>@Localizer["Edit Article"]</h2>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back"]</a>
 </div>
 
 <div class="form-page-card">
@@ -17,39 +17,54 @@
                 <div asp-validation-summary="ModelOnly" class="alert alert-danger d-none"></div>
 
                 <div class="mb-3">
-                    <label asp-for="Title" class="form-label"></label>
+                    <label asp-for="Title" class="form-label">@Localizer["Title"]</label>
                     <input asp-for="Title" class="form-control"/>
                 </div>
-
                 <div class="mb-3">
-                    <label asp-for="Summary" class="form-label"></label>
-                    <input asp-for="Summary" class="form-control"/>
+                    <label asp-for="TitleMk" class="form-label">@Localizer["Title (Macedonian)"]</label>
+                    <textarea asp-for="TitleMk" class="form-control" rows="3" lang="mk"></textarea>
+                    <span asp-validation-for="TitleMk" class="text-danger small"></span>
                 </div>
 
                 <div class="mb-3">
-                    <label asp-for="Content" class="form-label"></label>
+                    <label asp-for="Summary" class="form-label">@Localizer["Summary"]</label>
+                    <input asp-for="Summary" class="form-control"/>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="SummaryMk" class="form-label">@Localizer["Summary (Macedonian)"]</label>
+                    <textarea asp-for="SummaryMk" class="form-control" rows="3" lang="mk"></textarea>
+                    <span asp-validation-for="SummaryMk" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Content" class="form-label">@Localizer["Content"]</label>
                     <textarea asp-for="Content" class="form-control" rows="6"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="ContentMk" class="form-label">@Localizer["Content (Macedonian)"]</label>
+                    <textarea asp-for="ContentMk" class="form-control" rows="3" lang="mk"></textarea>
+                    <span asp-validation-for="ContentMk" class="text-danger small"></span>
                 </div>
 
                 <div class="row g-3 mb-3">
                     <div class="col-sm-6">
-                        <label asp-for="Author" class="form-label"></label>
+                        <label asp-for="Author" class="form-label">@Localizer["Author"]</label>
                         <input asp-for="Author" class="form-control"/>
                     </div>
                     <div class="col-sm-6">
-                        <label asp-for="PublishedDate" class="form-label"></label>
+                        <label asp-for="PublishedDate" class="form-label">@Localizer["PublishedDate"]</label>
                         <input asp-for="PublishedDate" type="datetime-local" class="form-control"/>
                     </div>
                 </div>
 
                 <div class="form-check mb-4">
                     <input asp-for="IsPublished" class="form-check-input"/>
-                    <label asp-for="IsPublished" class="form-check-label">Published</label>
+                    <label asp-for="IsPublished" class="form-check-label">@Localizer["Published"]</label>
                 </div>
 
                 <div class="d-flex gap-2">
-                    <button class="btn btn-primary" type="submit">Save</button>
-                    <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                    <button class="btn btn-primary" type="submit">@Localizer["Save"]</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Cancel"]</a>
                 </div>
             </form>
         </div>

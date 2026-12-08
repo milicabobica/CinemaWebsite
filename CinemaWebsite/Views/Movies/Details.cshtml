@@ -23,11 +23,11 @@
 }
 
 <div class="mb-4">
-    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back to Movies</a>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back to Movies"]</a>
     @if (User.IsInRole("Admin"))
     {
-        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm ms-2">Edit</a>
-        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-sm ms-2">Delete</a>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm ms-2">@Localizer["Edit"]</a>
+        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-sm ms-2">@Localizer["Delete"]</a>
     }
 </div>
 
@@ -47,7 +47,7 @@
         background: linear-gradient(90deg, var(--bg) 0%, rgba(5,5,7,0.85) 40%, rgba(5,5,7,0.4) 100%);
         z-index: 2;">
     </div>
-    
+
     <div class="position-relative z-3 p-4 p-lg-5">
         <div class="row g-4 align-items-center">
             <!-- Poster -->
@@ -56,15 +56,15 @@
                     <img src="@(string.IsNullOrWhiteSpace(Model.PosterUrl) ? "https://placehold.co/400x600/12172A/5B7B9A?text=No+Poster" : Model.PosterUrl)"
                          class="img-fluid w-100 h-100"
                          style="object-fit:cover"
-                         alt="@Model.Title poster"/>
+                         alt="@Localizer["{0} poster", Model.Title]"/>
                 </div>
             </div>
-            
+
             <!-- Movie Details -->
             <div class="col-sm-7 col-md-8 col-lg-9 d-flex flex-column gap-3">
                 <div>
                     <h1 class="display-5 fw-bold mb-2 text-white" style="text-shadow: 0 4px 20px rgba(0,0,0,0.5);">@Model.Title</h1>
-                    
+
                     <div class="d-flex flex-wrap gap-2 mb-4 align-items-center">
                         @if (Model.MovieGenres.Any())
                         {
@@ -79,9 +79,9 @@
                         }
                     </div>
 
-                    @if (!string.IsNullOrWhiteSpace(Model.Description))
+                    @if (!string.IsNullOrWhiteSpace(Model.LocalizedDescription))
                     {
-                        <p class="fs-5 text-white-50 mb-0" style="max-width: 800px; line-height: 1.6;">@Model.Description</p>
+                        <p class="fs-5 text-white-50 mb-0" style="max-width: 800px; line-height: 1.6;">@Model.LocalizedDescription</p>
                     }
                 </div>
 
@@ -90,40 +90,40 @@
                     @if (!string.IsNullOrWhiteSpace(Model.Director))
                     {
                         <div class="col-6 col-md-4">
-                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">Director</div>
+                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">@Localizer["Director"]</div>
                             <div class="fw-semibold text-white">@Model.Director</div>
                         </div>
                     }
                     @if (!string.IsNullOrWhiteSpace(Model.Cast))
                     {
                         <div class="col-6 col-md-4">
-                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">Cast</div>
+                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">@Localizer["Cast"]</div>
                             <div class="fw-semibold text-white text-truncate" title="@Model.Cast">@Model.Cast</div>
                         </div>
                     }
                     @if (Model.Duration > 0)
                     {
                         <div class="col-6 col-md-4">
-                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">Duration</div>
-                            <div class="fw-semibold text-white">@Model.Duration min</div>
+                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">@Localizer["Duration"]</div>
+                            <div class="fw-semibold text-white">@Localizer["{0} min", Model.Duration]</div>
                         </div>
                     }
                     <div class="col-6 col-md-4">
-                        <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">Release</div>
+                        <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">@Localizer["Release"]</div>
                         <div class="fw-semibold text-white">@Model.ReleaseDate.ToString("MMM yyyy")</div>
                     </div>
                     @if (!string.IsNullOrWhiteSpace(Model.AgeRating))
                     {
                         <div class="col-6 col-md-4">
-                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">Age Rating</div>
+                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">@Localizer["Age Rating"]</div>
                             <div class="fw-semibold text-white">@Model.AgeRating</div>
                         </div>
                     }
                     @if (!string.IsNullOrWhiteSpace(Model.Language))
                     {
                         <div class="col-6 col-md-4">
-                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">Language</div>
-                            <div class="fw-semibold text-white">@Model.Language @(string.IsNullOrWhiteSpace(Model.SubtitleLanguage) ? "" : $" (Sub: {Model.SubtitleLanguage})")</div>
+                            <div class="text-white-50 small text-uppercase tracking-wider mb-1" style="font-size: 0.75rem;">@Localizer["Language"]</div>
+                            <div class="fw-semibold text-white">@Model.Language @(string.IsNullOrWhiteSpace(Model.SubtitleLanguage) ? "" : Localizer[" (Sub: {0})", Model.SubtitleLanguage].Value)</div>
                         </div>
                     }
                 </div>
@@ -137,14 +137,14 @@
     <div class="col-lg-7 col-xl-8">
         <div class="d-flex justify-content-between align-items-end mb-4 border-bottom border-secondary border-opacity-25 pb-3">
             <div>
-                <h3 class="fw-bold mb-1">Book Tickets</h3>
+                <h3 class="fw-bold mb-1">@Localizer["Book Tickets"]</h3>
                 @if (ViewBag.FilteredDay != null)
                 {
-                    <p class="text-muted mb-0">Showing available times for <strong>@ViewBag.FilteredDay</strong></p>
+                    <p class="text-muted mb-0">@Localizer["Showing available times for"] <strong>@ViewBag.FilteredDay</strong></p>
                 }
                 else
                 {
-                    <p class="text-muted mb-0">Select a showtime below.</p>
+                    <p class="text-muted mb-0">@Localizer["Select a showtime below."]</p>
                 }
             </div>
         </div>
@@ -158,15 +158,15 @@
                         <div class="card-body p-3 p-md-4">
                             <div class="row align-items-center g-3 text-center text-md-start">
                                 <div class="col-12 col-md-3">
-                                    <div class="text-muted small text-uppercase tracking-wider mb-1" style="font-size: 0.7rem;">Date</div>
+                                    <div class="text-muted small text-uppercase tracking-wider mb-1" style="font-size: 0.7rem;">@Localizer["Date"]</div>
                                     <div class="fw-bold fs-5">@screening.StartTime.ToString("dd MMM")</div>
                                 </div>
                                 <div class="col-6 col-md-3 border-md-start border-secondary border-opacity-25 ps-md-4">
-                                    <div class="text-muted small text-uppercase tracking-wider mb-1" style="font-size: 0.7rem;">Time</div>
+                                    <div class="text-muted small text-uppercase tracking-wider mb-1" style="font-size: 0.7rem;">@Localizer["Time"]</div>
                                     <div class="fw-bold fs-4 text-white" style="color:var(--accent) !important;">@screening.StartTime.ToString("HH:mm")</div>
                                 </div>
                                 <div class="col-6 col-md-3 border-start border-secondary border-opacity-25 ps-4">
-                                    <div class="text-muted small text-uppercase tracking-wider mb-1" style="font-size: 0.7rem;">Hall</div>
+                                    <div class="text-muted small text-uppercase tracking-wider mb-1" style="font-size: 0.7rem;">@Localizer["Hall"]</div>
                                     <div class="fw-semibold">@screening.CinemaHall.Name</div>
                                     <div class="text-success small fw-bold mt-1">@screening.Price.ToMoney()</div>
                                 </div>
@@ -174,7 +174,7 @@
                                     <a asp-controller="Reservations"
                                        asp-action="Create"
                                        asp-route-screeningId="@screening.Id"
-                                       class="btn btn-primary w-100 py-2 rounded-pill fw-bold">Get Tickets</a>
+                                       class="btn btn-primary w-100 py-2 rounded-pill fw-bold">@Localizer["Get Tickets"]</a>
                                 </div>
                             </div>
                         </div>
@@ -186,20 +186,20 @@
         {
             <div class="empty-state card border-0 p-5" style="background: var(--bg-elevated); border-radius: 12px;">
                 <div class="empty-icon fs-1 mb-3">🎟️</div>
-                <h5 class="fw-bold text-white">No Screenings Available</h5>
-                <p class="text-muted">There are currently no upcoming showtimes scheduled for this movie.</p>
+                <h5 class="fw-bold text-white">@Localizer["No Screenings Available"]</h5>
+                <p class="text-muted">@Localizer["There are currently no upcoming showtimes scheduled for this movie."]</p>
             </div>
         }
     </div>
 
     <!-- Trailer Section -->
     <div class="col-lg-5 col-xl-4">
-        <h4 class="fw-bold mb-4">Trailer</h4>
+        <h4 class="fw-bold mb-4">@Localizer["Trailer"]</h4>
         @if (!string.IsNullOrWhiteSpace(embedUrl))
         {
             <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow" style="border: 1px solid rgba(255,255,255,0.1);">
                 <iframe src="@embedUrl"
-                        title="@Model.Title Trailer"
+                        title="@Localizer["{0} Trailer", Model.Title]"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         referrerpolicy="strict-origin-when-cross-origin"
                         allowfullscreen>
@@ -210,13 +210,13 @@
         {
             <a href="@trailer" target="_blank" rel="noopener" class="card border-0 text-center p-5 text-decoration-none" style="background: var(--bg-card); border-radius: 16px;">
                 <div class="fs-1 mb-2">▶️</div>
-                <div class="fw-bold text-white">Watch Trailer on YouTube ↗</div>
+                <div class="fw-bold text-white">@Localizer["Watch Trailer on YouTube ↗"]</div>
             </a>
         }
         else
         {
             <div class="card border-0 text-center p-5" style="background: var(--bg-elevated); border-radius: 16px;">
-                <div class="text-muted">No trailer available</div>
+                <div class="text-muted">@Localizer["No trailer available"]</div>
             </div>
         }
     </div>

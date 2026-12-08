@@ -45,7 +45,7 @@ public class ScreeningTimeTests
         using var provider = services.BuildServiceProvider();
         var httpContext = new DefaultHttpContext();
         var controller = new ReservationsController(context, new ReservationService(context),
-            provider.GetRequiredService<UserManager<ApplicationUser>>(), new EphemeralDataProtectionProvider())
+            provider.GetRequiredService<UserManager<ApplicationUser>>(), new EphemeralDataProtectionProvider(), LocalizationTests.Messages())
         {
             ControllerContext = new ControllerContext { HttpContext = httpContext },
             TempData = new TempDataDictionary(httpContext, new MemoryTempDataProvider())
@@ -82,7 +82,7 @@ public class ScreeningTimeTests
         context.Screenings.Add(upcoming);
         await context.SaveChangesAsync();
 
-        var controller = new MoviesController(context);
+        var controller = new MoviesController(context, LocalizationTests.Messages());
         var result = Assert.IsType<ViewResult>(await controller.Details(started.MovieId, null));
         var movie = Assert.IsType<Movie>(result.Model);
 

@@ -9,9 +9,9 @@
     <div class="d-flex gap-2">
         @if (User.IsInRole("Admin"))
         {
-            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">Edit</a>
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary btn-sm">@Localizer["Edit"]</a>
         }
-        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back</a>
+        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back"]</a>
     </div>
 </div>
 
@@ -37,6 +37,6 @@ else
 {
     <div class="empty-state">
         <div class="empty-icon">🎬</div>
-        <p class="text-muted">No movies in this genre yet.</p>
+        <p class="text-muted">@Localizer["No movies in this genre yet."]</p>
     </div>
 }

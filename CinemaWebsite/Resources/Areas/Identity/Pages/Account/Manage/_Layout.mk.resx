@@ -14,22 +14,22 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
   </resheader>
   <data name="Manage your account" xml:space="preserve">
-    <value />
+    <value>Управувајте со вашата сметка</value>
     <comment>Translate into Macedonian: Manage your account
 Areas/Identity/Pages/Account/Manage/_Layout.cshtml: h1 text</comment>
   </data>
   <data name="Update your profile, email and security settings." xml:space="preserve">
-    <value />
+    <value>Ажурирајте ги вашиот профил, емаил и безбедносните поставки.</value>
     <comment>Translate into Macedonian: Update your profile, email and security settings.
 Areas/Identity/Pages/Account/Manage/_Layout.cshtml: p text</comment>
   </data>
   <data name="Account settings" xml:space="preserve">
-    <value />
+    <value>Поставки на сметката</value>
     <comment>Translate into Macedonian: Account settings
 Areas/Identity/Pages/Account/Manage/_Layout.cshtml: nav aria-label</comment>
   </data>
   <data name="Selected account setting" xml:space="preserve">
-    <value />
+    <value>Избрана поставка на сметката</value>
     <comment>Translate into Macedonian: Selected account setting
 Areas/Identity/Pages/Account/Manage/_Layout.cshtml: section aria-label</comment>
   </data>

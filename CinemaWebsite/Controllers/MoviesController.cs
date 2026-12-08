@@ -1,3 +1,4 @@
+using Microsoft.Extensions.Localization;
 using CinemaWebsite.Data;
 using CinemaWebsite.Models;
 using CinemaWebsite.Services;
@@ -8,7 +9,7 @@ using Microsoft.EntityFrameworkCore;
 namespace CinemaWebsite.Controllers;
 
 [Authorize(Roles = "Admin")]
-public class MoviesController(ApplicationDbContext context) : Controller {
+public class MoviesController(ApplicationDbContext context, IStringLocalizer<SharedResource> messages) : Controller {
     [AllowAnonymous]
     public async Task<IActionResult> Index(string? search, int? genreId, string? status, string? language,
         string? day) {
@@ -42,7 +43,7 @@ public class MoviesController(ApplicationDbContext context) : Controller {
                 query = query.Where(m => m.ReleaseDate > now);
             }
         }
-        
+
 
         if (!string.IsNullOrWhiteSpace(day) && Enum.TryParse<DayOfWeek>(day, true, out var selectedDay)) {
             var screeningNow = CinemaTime.Now;
@@ -110,7 +111,7 @@ public class MoviesController(ApplicationDbContext context) : Controller {
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(Movie movie, int[] selectedGenreIds) {
         if (selectedGenreIds.Length == 0) {
-            ModelState.AddModelError("selectedGenreIds", "Please select at least one genre");
+            ModelState.AddModelError("selectedGenreIds", messages["Please select at least one genre"].Value);
         }
 
         if (!ModelState.IsValid) {
@@ -161,7 +162,7 @@ public class MoviesController(ApplicationDbContext context) : Controller {
         if (id != movie.Id) return BadRequest();
 
         if (selectedGenreIds.Length == 0) {
-            ModelState.AddModelError("selectedGenreIds", "Please select at least one genre.");
+            ModelState.AddModelError("selectedGenreIds", messages["Please select at least one genre."].Value);
         }
 
         if (!ModelState.IsValid) {
@@ -186,13 +187,13 @@ public class MoviesController(ApplicationDbContext context) : Controller {
         var genresToRemove = existingMovie.MovieGenres
             .Where(mg => !selectedIds.Contains(mg.GenreId))
             .ToList();
-        
+
         context.MovieGenres.RemoveRange(genresToRemove);
 
         var existingGenreIds = existingMovie.MovieGenres
             .Select(mg => mg.GenreId)
             .ToHashSet();
-        
+
         foreach (var genreId in selectedIds) {
             if (!existingGenreIds.Contains(genreId)) {
                 existingMovie.MovieGenres.Add(new MovieGenre{

@@ -184,6 +184,7 @@ public static class DatabaseSeeder
         await SeedMoviesAndScreeningsAsync(context);
         await SeedNewsAndServicesAsync(context);
         await SeedEmployeesAsync(context);
+        await SeedContentTranslations.ApplyAsync(context);
     }
 
     private static async Task SeedEmployeesAsync(ApplicationDbContext context)
@@ -312,7 +313,7 @@ public static class DatabaseSeeder
             if (existingMoviesByTitle.TryGetValue(seed.Title, out var existing)) {
                 existing.PosterUrl = seed.PosterUrl;
                 existing.TrailerUrl = seed.TrailerUrl;
-                existing.Description = seed.Description;
+                // Preserve descriptions edited by administrators.
             }
         }
 

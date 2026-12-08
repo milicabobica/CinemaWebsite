@@ -1,4 +1,4 @@
-﻿namespace CinemaWebsite.ViewModels;
+namespace CinemaWebsite.ViewModels;
 
 using System.ComponentModel.DataAnnotations;
 
@@ -7,6 +7,7 @@ public class PaymentViewModel
 {
     public int ReservationId { get; set; }
 
+    [Display(Name = "ScreeningId")]
     public int ScreeningId { get; set; }
 
     public DateTime? ExpiresAtUtc { get; set; }
@@ -42,6 +43,7 @@ public class PaymentViewModel
     [Display(Name = "Billing Address")]
     public string BillingAddress { get; set; } = string.Empty;
 
+    [Display(Name = "TotalPrice")]
     public decimal TotalPrice { get; set; }
 
     public string MovieTitle { get; set; } = string.Empty;

@@ -43,4 +43,6 @@ Views/Services/Edit.cshtml: button text</comment>
     <comment>Translate into Macedonian: Cancel
 Views/Services/Edit.cshtml: a text</comment>
   </data>
+  <data name="Name (Macedonian)" xml:space="preserve"><value>Име (македонски)</value></data>
+  <data name="Description (Macedonian)" xml:space="preserve"><value>Опис (македонски)</value></data>
 </root>

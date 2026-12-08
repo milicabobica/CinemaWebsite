@@ -1,12 +1,12 @@
 @model CinemaWebsite.Models.Genre
 
 @{
-    ViewData["Title"] = "Create Genre";
+    ViewData["Title"] = Localizer["Create Genre"];
 }
 
 <div class="page-header">
-    <h2>Create Genre</h2>
-    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">← Back</a>
+    <h2>@Localizer["Create Genre"]</h2>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">@Localizer["← Back"]</a>
 </div>
 
 <div class="form-page-card">
@@ -15,13 +15,13 @@
             <form asp-action="Create" method="post">
                 <div asp-validation-summary="ModelOnly" class="alert alert-danger d-none"></div>
                 <div class="mb-4">
-                    <label asp-for="Name" class="form-label"></label>
+                    <label asp-for="Name" class="form-label">@Localizer["Name"]</label>
                     <input asp-for="Name" class="form-control"/>
                     <span asp-validation-for="Name" class="text-danger small"></span>
                 </div>
                 <div class="d-flex gap-2">
-                    <button class="btn btn-primary" type="submit">Save</button>
-                    <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                    <button class="btn btn-primary" type="submit">@Localizer["Save"]</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Cancel"]</a>
                 </div>
             </form>
         </div>

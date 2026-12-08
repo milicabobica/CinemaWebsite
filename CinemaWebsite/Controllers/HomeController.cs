@@ -73,7 +73,7 @@ public class HomeController(ApplicationDbContext context) : Controller
             CookieRequestCultureProvider.MakeCookieValue(new RequestCulture(culture)),
             new CookieOptions { Expires = DateTimeOffset.UtcNow.AddYears(1), IsEssential = true });
 
-        return LocalRedirect(returnUrl ?? Url.Action(nameof(Index))!);
+        return LocalRedirect(Url.IsLocalUrl(returnUrl) ? returnUrl! : Url.Content("~/"));
     }
 
     [HttpPost]

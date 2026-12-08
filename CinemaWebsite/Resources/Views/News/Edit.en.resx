@@ -57,4 +57,7 @@
     <value>Cancel</value>
     <comment>Views/News/Edit.cshtml: a text</comment>
   </data>
+  <data name="Title (Macedonian)" xml:space="preserve"><value>Title (Macedonian)</value></data>
+  <data name="Summary (Macedonian)" xml:space="preserve"><value>Summary (Macedonian)</value></data>
+  <data name="Content (Macedonian)" xml:space="preserve"><value>Content (Macedonian)</value></data>
 </root>
